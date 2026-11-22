@@ -79,6 +79,31 @@ class DownloadSourceFilesTests(unittest.TestCase):
         self.assertIn("inputs.csv", downloaded)
         self.assertEqual(existing.read_bytes(), b"pinned snapshot")
 
+    def test_failed_overwrite_keeps_the_entire_existing_snapshot(self):
+        original = {
+            filename: f"old snapshot: {filename}".encode()
+            for filename in validator.TABLE_SCHEMAS
+        }
+        for filename, payload in original.items():
+            (self.data_dir / filename).write_bytes(payload)
+
+        calls = 0
+
+        def open_url(request, timeout):
+            nonlocal calls
+            calls += 1
+            if calls == 3:
+                raise OSError("simulated network failure")
+            return FakeResponse(b"new pinned snapshot")
+
+        with patch.object(validator.urllib.request, "urlopen", side_effect=open_url):
+            with self.assertRaisesRegex(OSError, "simulated network failure"):
+                validator.download_source_files(self.data_dir, overwrite=True)
+
+        for filename, payload in original.items():
+            self.assertEqual((self.data_dir / filename).read_bytes(), payload)
+        self.assertEqual(list(self.data_dir.glob(".eto-download-*")), [])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -11,6 +11,7 @@ import csv
 import json
 import math
 import sys
+import tempfile
 import urllib.request
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -51,27 +52,39 @@ TABLE_SCHEMAS: dict[str, tuple[str, ...]] = {
 def download_source_files(
     data_dir: Path, *, overwrite: bool = False, timeout: int = 30
 ) -> list[str]:
-    """Download source files from a pinned upstream commit; preserve existing files."""
-    data_dir.mkdir(parents=True, exist_ok=True)
-    downloaded: list[str] = []
-    for filename in TABLE_SCHEMAS:
-        destination = data_dir / filename
-        if destination.exists() and not overwrite:
-            continue
-        request = urllib.request.Request(
-            f"{SOURCE_BASE_URL}/{filename}",
-            headers={"User-Agent": "AtmoGraph-ETO-validator/1.0"},
-        )
-        with urllib.request.urlopen(request, timeout=timeout) as response:
-            payload = response.read()
-        if not payload:
-            raise ValueError(f"Upstream returned an empty file for {filename}")
-        temporary = destination.with_suffix(destination.suffix + ".part")
-        temporary.write_bytes(payload)
-        temporary.replace(destination)
-        downloaded.append(filename)
-    return downloaded
+    """Download the pinned tables as one staged batch.
 
+    Fetch every required file into a temporary directory before replacing any
+    destination. A network or empty-response failure therefore leaves the
+    existing local snapshot untouched instead of mixing old and new files.
+    """
+    data_dir.mkdir(parents=True, exist_ok=True)
+    targets = [
+        filename
+        for filename in TABLE_SCHEMAS
+        if overwrite or not (data_dir / filename).exists()
+    ]
+    if not targets:
+        return []
+
+    with tempfile.TemporaryDirectory(prefix=".eto-download-", dir=data_dir) as staging:
+        staging_dir = Path(staging)
+        for filename in targets:
+            request = urllib.request.Request(
+                f"{SOURCE_BASE_URL}/{filename}",
+                headers={"User-Agent": "AtmoGraph-ETO-validator/1.0"},
+            )
+            with urllib.request.urlopen(request, timeout=timeout) as response:
+                payload = response.read()
+            if not payload:
+                raise ValueError(f"Upstream returned an empty file for {filename}")
+            (staging_dir / filename).write_bytes(payload)
+
+        # Do not touch destination files until every network read has succeeded.
+        for filename in targets:
+            (staging_dir / filename).replace(data_dir / filename)
+
+    return targets
 
 def _error(report: dict[str, Any], message: str) -> None:
     report["errors"].append(message)
