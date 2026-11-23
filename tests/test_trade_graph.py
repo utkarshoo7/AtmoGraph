@@ -126,3 +126,22 @@ def test_ignores_out_of_scope_hs_code_before_validating_other_fields():
 
     assert graph.number_of_nodes() == 0
     assert graph.number_of_edges() == 0
+
+def test_preserves_separate_edges_for_different_months_and_hs_codes():
+    records = [
+        sample_record(period="202501", hs_code="854231", import_value_usd="1200"),
+        sample_record(period="202502", hs_code="854231", import_value_usd="900"),
+        sample_record(period="202501", hs_code="854232", import_value_usd="500"),
+    ]
+
+    graph = build_trade_graph(records)
+
+    assert graph.number_of_edges() == 3
+    assert set(graph["Taiwan"]["India"]) == {
+        "202501_854231",
+        "202502_854231",
+        "202501_854232",
+    }
+    assert graph["Taiwan"]["India"]["202501_854231"]["import_value_usd"] == pytest.approx(1200)
+    assert graph["Taiwan"]["India"]["202502_854231"]["import_value_usd"] == pytest.approx(900)
+    assert graph["Taiwan"]["India"]["202501_854232"]["import_value_usd"] == pytest.approx(500)
