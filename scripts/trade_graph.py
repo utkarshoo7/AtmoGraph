@@ -104,7 +104,7 @@ def build_trade_graph(
     for (exporter, importer, period, hs_code), values in totals.items():
         quantity = (
             values["quantity_tonnes"]
-            if values["quantity_rows"] > 0
+            if values["quantity_rows"] == values["source_row_count"]
             else None
         )
         graph.add_edge(
@@ -116,6 +116,7 @@ def build_trade_graph(
             relationship="REPORTED_IMPORT",
             import_value_usd=values["import_value_usd"],
             quantity_tonnes=quantity,
+            quantity_row_count=values["quantity_rows"],
             source=SOURCE_NAME,
             source_row_count=values["source_row_count"],
         )

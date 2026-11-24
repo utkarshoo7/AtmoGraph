@@ -50,6 +50,7 @@ def test_aggregates_duplicate_records_for_same_trade_key():
     assert graph.number_of_edges() == 1
     assert edge["import_value_usd"] == pytest.approx(2000)
     assert edge["quantity_tonnes"] == pytest.approx(4)
+    assert edge["quantity_row_count"] == 2
     assert edge["source_row_count"] == 2
 
 
@@ -57,6 +58,21 @@ def test_missing_quantity_is_preserved_as_none():
     graph = build_trade_graph([sample_record(quantity_tonnes="")])
     edge = graph["Taiwan"]["India"]["202501_854231"]
 
+    assert edge["quantity_tonnes"] is None
+    assert edge["quantity_row_count"] == 0
+
+
+def test_partial_quantity_coverage_does_not_create_a_partial_total():
+    records = [
+        sample_record(quantity_tonnes="2.5"),
+        sample_record(quantity_tonnes=""),
+    ]
+
+    graph = build_trade_graph(records)
+    edge = graph["Taiwan"]["India"]["202501_854231"]
+
+    assert edge["source_row_count"] == 2
+    assert edge["quantity_row_count"] == 1
     assert edge["quantity_tonnes"] is None
 
 
@@ -126,6 +142,7 @@ def test_ignores_out_of_scope_hs_code_before_validating_other_fields():
 
     assert graph.number_of_nodes() == 0
     assert graph.number_of_edges() == 0
+
 
 def test_preserves_separate_edges_for_different_months_and_hs_codes():
     records = [
