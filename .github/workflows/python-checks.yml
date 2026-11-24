@@ -40,3 +40,6 @@ jobs:
 
       - name: Check validator CLI
         run: python scripts/validate_eto_data.py --help
+
+      - name: Check Comtrade downloader CLI
+        run: python scripts/download_comtrade.py --help

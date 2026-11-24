@@ -8,3 +8,4 @@ data/raw/
 *.pt
 .ipynb_checkpoints/
 dist/
+data/comtrade/

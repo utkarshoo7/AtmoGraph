@@ -26,6 +26,29 @@ python scripts/validate_eto_data.py
 
 The command prints a JSON report and exits non-zero when required files, columns, IDs, references, years, or market-share values fail validation. Warnings identify source conditions that require care, including repeated identical provider rows. ETO market-share values are optional and rounded in the source; the validator does not enforce that supplier shares sum to 100%.
 
+## Reproducible UN Comtrade extraction
+
+The repository now includes a resumable monthly importer for the four in-scope HS6 codes. It uses the registered-account Data API, not the public preview endpoint (which is limited to 500 rows).
+
+Set your subscription key in the current shell; do not put it in a command-line argument or commit it:
+
+```powershell
+$env:UN_COMTRADE_API_KEY = "your-key"
+```
+
+Preview the query plan first. The reporter code below is an India syntax example only; replace it with the mentor-approved UN M49 reporter codes:
+
+```powershell
+python scripts/download_comtrade.py --reporters 356 --classification H5 --start-period 201701 --end-period 201712 --dry-run
+python scripts/download_comtrade.py --reporters 356 --classification H5 --start-period 201701 --end-period 201712
+```
+
+Choose one classification for a panel: `H5` (HS 2017) or `H6` (HS 2022). The script makes one request per reporter-month, asks for all partners, removes the World aggregate (partner code `0`) to avoid double counting, and writes raw JSON snapshots, per-query normalized CSVs, a combined `ic_imports_monthly.csv`, and a resumable manifest under `data/comtrade/`. It records query parameters and retrieval timestamps, keeps quantity-estimation and classification flags, and never fills missing months or quantities with zero.
+
+The Free API plan allows up to 100,000 records per Data API call, 500 calls per day, and one call per second. The script enforces those limits in a single output directory, waits between requests, and skips completed reporter-months on rerun. Run only one downloader process at a time against that output directory. A 9-year monthly series is 108 calls per reporter, so a multi-reporter panel may need several days. If a response reaches the record cap or is inconsistent, the script stops instead of saving a possibly truncated result.
+
+See [`docs/COMTRADE_DATA_CONTRACT.md`](docs/COMTRADE_DATA_CONTRACT.md) for the normalization and provenance rules. The API key and downloaded data are not committed.
+
 ## Comtrade normalized-data contract check
 
 The trade graph expects a cleaned, import-only monthly HS 8542 CSV. The contract and validation rules are documented in [\`docs/COMTRADE_DATA_CONTRACT.md\`](docs/COMTRADE_DATA_CONTRACT.md). Once the team has produced that normalized file, validate it with:
