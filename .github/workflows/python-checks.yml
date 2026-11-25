@@ -43,3 +43,6 @@ jobs:
 
       - name: Check Comtrade downloader CLI
         run: python scripts/download_comtrade.py --help
+
+      - name: Check Comtrade coverage audit CLI
+        run: python scripts/audit_comtrade_coverage.py --help
