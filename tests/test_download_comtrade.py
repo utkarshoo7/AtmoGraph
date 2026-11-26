@@ -154,6 +154,30 @@ class ComtradeDownloadTests(unittest.TestCase):
             self.assertTrue(result["quota_stopped"])
             self.assertEqual(result["pending_queries"], 1)
 
+    def test_manifest_rejects_changed_extraction_scope(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "manifest.json"
+            manifest = downloader._load_manifest(path, "H5")
+            manifest["hs_codes"] = ["854231"]
+            downloader._write_json(path, manifest)
+
+            with self.assertRaisesRegex(
+                downloader.ComtradeDownloadError, "hs_codes"
+            ):
+                downloader._load_manifest(path, "H5")
+
+    def test_manifest_rejects_malformed_resume_state(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "manifest.json"
+            manifest = downloader._load_manifest(path, "H5")
+            manifest["completed"] = []
+            downloader._write_json(path, manifest)
+
+            with self.assertRaisesRegex(
+                downloader.ComtradeDownloadError, "completed"
+            ):
+                downloader._load_manifest(path, "H5")
+
     def test_dry_run_does_not_require_api_key(self):
         output = io.StringIO()
         with contextlib.redirect_stdout(output):

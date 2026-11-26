@@ -238,12 +238,39 @@ def _load_manifest(path: Path, classification: str) -> dict:
             manifest = json.loads(path.read_text(encoding="utf-8"))
         except (OSError, json.JSONDecodeError) as exc:
             raise ComtradeDownloadError(f"cannot read manifest {path}: {exc}") from exc
+        if not isinstance(manifest, dict):
+            raise ComtradeDownloadError("manifest root must be a JSON object")
         if manifest.get("version") != 1:
             raise ComtradeDownloadError("unsupported Comtrade manifest version")
         if manifest.get("classification_code") != classification:
             raise ComtradeDownloadError("output directory already contains another HS classification; use a separate output directory")
-        manifest.setdefault("completed", {})
-        manifest.setdefault("calls_by_ist_date", {})
+
+        # A resume checkpoint is safe only when its extraction contract still
+        # matches the code that is about to reuse its completed reporter-months.
+        expected_config = {
+            "api_endpoint": f"{API_BASE}/{classification}",
+            "frequency": "M",
+            "flow_code": "M",
+            "partner_selection": "all partners (partnerCode omitted); World total (partnerCode=0) excluded from normalized panel",
+            "hs_codes": list(HS_CODES),
+            "request_template": {
+                "cmdCode": ",".join(HS_CODES),
+                "flowCode": "M",
+                "maxrecords": MAX_RECORDS,
+                "one_reporter_and_one_month_per_request": True,
+            },
+        }
+        for field, expected in expected_config.items():
+            if manifest.get(field) != expected:
+                raise ComtradeDownloadError(
+                    f"output directory manifest has incompatible {field}; use a separate output directory"
+                )
+
+        for field in ("completed", "calls_by_ist_date"):
+            if field not in manifest:
+                manifest[field] = {}
+            elif not isinstance(manifest[field], dict):
+                raise ComtradeDownloadError(f"manifest field {field!r} must be a JSON object")
         return manifest
     return {
         "version": 1,
