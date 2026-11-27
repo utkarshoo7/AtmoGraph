@@ -9,6 +9,11 @@ from collections import defaultdict
 from pathlib import Path
 from typing import Mapping
 
+try:
+    from .comtrade_ids import validate_m49_code
+except ImportError:  # Support direct execution as `python scripts/validate_trade_data.py`.
+    from comtrade_ids import validate_m49_code
+
 
 IC_HS_CODES = frozenset({"854231", "854232", "854233", "854239"})
 MIN_YEAR = 2017
@@ -154,6 +159,22 @@ def validate_trade_csv(path: Path) -> dict:
                     if value is None:
                         _add_error(report, f"Row {row_number}: missing required field '{field}'")
                         row_valid = False
+
+                for field, value in (("reporter", reporter), ("partner", partner)):
+                    if value is None:
+                        continue
+                    try:
+                        code = validate_m49_code(
+                            value, field=field, row_number=row_number
+                        )
+                    except ValueError as exc:
+                        _add_error(report, str(exc))
+                        row_valid = False
+                    else:
+                        if field == "reporter":
+                            reporter = code
+                        else:
+                            partner = code
 
                 hs_code = _normalize_hs_code(hs_code_raw) if hs_code_raw else None
                 if hs_code_raw and hs_code is None:

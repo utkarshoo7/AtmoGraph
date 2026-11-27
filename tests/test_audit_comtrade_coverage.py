@@ -107,6 +107,26 @@ class AuditComtradeCoverageTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "World aggregate"):
                     audit.audit_coverage(self.path, start_period="201701", end_period="201701")
 
+    def test_rejects_non_numeric_country_identifiers(self):
+        for row in (
+            sample_row(reporter="India"),
+            sample_row(partner="Taiwan"),
+            sample_row(reporter="1234"),
+        ):
+            with self.subTest(row=row):
+                write_csv(self.path, [row])
+                with self.assertRaisesRegex(ValueError, "UN M49 numeric code"):
+                    audit.audit_coverage(
+                        self.path, start_period="201701", end_period="201701"
+                    )
+
+    def test_preserves_leading_zero_m49_codes_in_report(self):
+        write_csv(self.path, [sample_row(reporter="004", partner="049")])
+        report = audit.audit_coverage(
+            self.path, start_period="201701", end_period="201701"
+        )
+        self.assertEqual(report["reporter_coverage"][0]["reporter"], "004")
+
     def test_mixed_classification_revisions_are_rejected(self):
         write_csv(self.path, [
             sample_row(classification_code="H5"),

@@ -70,6 +70,30 @@ class ValidateTradeDataTests(unittest.TestCase):
         report = validator.validate_trade_csv(self.path)
         self.assertTrue(any("no data rows" in error for error in report["errors"]))
 
+    def test_rejects_non_numeric_and_world_country_identifiers(self):
+        cases = (
+            ("reporter", "India"),
+            ("partner", "Taiwan"),
+            ("reporter", "0"),
+            ("partner", "000"),
+            ("partner", "1234"),
+        )
+        for field, value in cases:
+            with self.subTest(field=field, value=value):
+                write_csv(self.path, [sample_row(**{field: value})])
+                report = validator.validate_trade_csv(self.path)
+                self.assertTrue(
+                    any(field in error and (
+                        "UN M49 numeric code" in error or "World aggregate" in error
+                    ) for error in report["errors"])
+                )
+
+    def test_accepts_leading_zero_m49_codes_as_text(self):
+        write_csv(self.path, [sample_row(reporter="004", partner="049")])
+        report = validator.validate_trade_csv(self.path)
+        self.assertTrue(report["summary"]["valid"])
+        self.assertEqual(report["errors"], [])
+
     def test_rejects_out_of_scope_hs_code(self):
         write_csv(self.path, [sample_row(hs_code="854290")])
         report = validator.validate_trade_csv(self.path)

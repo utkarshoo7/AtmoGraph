@@ -84,6 +84,16 @@ class ComtradeDownloadTests(unittest.TestCase):
         self.assertEqual(rows[0]["classification_code"], "H5")
         self.assertEqual(rows[0]["is_original_classification"], "True")
 
+    def test_rejects_non_numeric_partner_identifier(self):
+        invalid = {"count": 1, "data": [record(partner="Taiwan")], "error": ""}
+        with self.assertRaisesRegex(
+            downloader.ComtradeDownloadError, "UN M49 numeric code"
+        ):
+            downloader.normalize_response(
+                invalid, reporter="356", period="201701", classification="H5",
+                source_query="{}", retrieved_at_utc="now",
+            )
+
     def test_zero_or_missing_net_weight_stays_missing_quantity(self):
         for net_weight in (0, None):
             rows = downloader.normalize_response(

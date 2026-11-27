@@ -14,8 +14,8 @@ Default path: \`data/comtrade/ic_imports_monthly.csv\`.
 
 | Column | Required | Meaning and rules |
 |---|---:|---|
-| \`reporter\` | Yes | Stable UN Comtrade reporter identifier for the importing/reporting economy. Keep it as text so leading zeros are not lost. |
-| \`partner\` | Yes | Stable UN Comtrade partner identifier declared on the import observation. Keep it as text. |
+| \`reporter\` | Yes | Positive 1-3 digit UN M49 reporter code for the importing/reporting economy. Keep it as text so leading zeros are not lost; country names belong in \`reporter_name\`. Code \`0\` (World aggregate) is not a bilateral country and is rejected. |
+| \`partner\` | Yes | Positive 1-3 digit UN M49 partner code declared on the import observation. Keep it as text so leading zeros are not lost; country names belong in \`partner_name\`. Code \`0\` (World aggregate) is not a bilateral partner and is excluded. |
 | \`period\` | Yes | Calendar month in \`YYYYMM\` form, within \`201701\`–\`202512\`. |
 | \`hs_code\` | Yes | One of \`854231\`, \`854232\`, \`854233\`, or \`854239\`. A dotted source form such as \`8542.31\` is accepted by the validator and normalized for scope checking. |
 | \`import_value_usd\` | Yes | Non-negative numeric import value already expressed in USD. Do not mix currencies or apply an undocumented conversion. |
@@ -29,7 +29,7 @@ The validator allows additional source/provenance columns. Keep the raw API extr
 - A blank \`quantity_tonnes\` is missing information, not a zero quantity.
 - Convert a source quantity only after confirming its unit. Never sum unlike units or HS6 series with incompatible units.
 - Duplicate (\`reporter\`, \`partner\`, \`period\`, \`hs_code\`) keys require review. They may reflect additional source dimensions; aggregate them only after deciding what those dimensions mean. If only some duplicate rows have quantity, a summed quantity is partial and must not be treated as complete.
-- Keep reporter/partner identifiers and display names in separate fields or lookup tables. Do not mix codes and names in the same identifier column.
+- Keep reporter/partner identifiers and display names in separate fields or lookup tables. Do not mix codes and names in the same identifier column. The validator and coverage audit require positive 1-3 digit numeric M49 codes; the downloader excludes partner code \`0\` (World aggregate).
 - Preserve source provenance so every cleaned row can be traced to the raw extract and query that produced it.
 
 ## Reproducible API extraction

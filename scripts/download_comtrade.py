@@ -16,6 +16,11 @@ import urllib.request
 from pathlib import Path
 from typing import Callable
 
+try:
+    from .comtrade_ids import validate_m49_code
+except ImportError:  # Support direct execution as `python scripts/download_comtrade.py`.
+    from comtrade_ids import validate_m49_code
+
 API_BASE = "https://comtradeapi.un.org/data/v1/get/C/M"
 API_KEY_ENV = "UN_COMTRADE_API_KEY"
 HS_CODES = ("854231", "854232", "854233", "854239")
@@ -161,10 +166,16 @@ def normalize_response(payload: dict, *, reporter: str, period: str,
         hs_code = _text(record.get("cmdCode")).replace(".", "")
         if hs_code not in HS_CODES:
             raise ComtradeDownloadError(f"response row {index} has out-of-scope HS code {hs_code!r}")
-        partner = _text(record.get("partnerCode"))
-        if not partner:
-            raise ComtradeDownloadError(f"response row {index} has no partnerCode")
         # With no partnerCode filter, Comtrade returns individual partners plus World (0).
+        try:
+            partner = validate_m49_code(
+                record.get("partnerCode"),
+                field="partnerCode",
+                row_number=index,
+                allow_world=True,
+            )
+        except ValueError as exc:
+            raise ComtradeDownloadError(str(exc)) from exc
         if partner == "0":
             continue
         value = _number(record.get("primaryValue"), "primaryValue")

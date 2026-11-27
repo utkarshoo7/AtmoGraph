@@ -10,6 +10,11 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Mapping
 
+try:
+    from .comtrade_ids import validate_m49_code
+except ImportError:  # Support direct execution as `python scripts/audit_comtrade_coverage.py`.
+    from comtrade_ids import validate_m49_code
+
 IC_HS_CODES = ("854231", "854232", "854233", "854239")
 MIN_YEAR = 2017
 MAX_YEAR = 2025
@@ -88,18 +93,16 @@ def audit_coverage(path: Path, *, start_period: str = "201701", end_period: str 
         for row_number, row in enumerate(reader, start=2):
             if None in row:
                 raise ValueError(f"Row {row_number}: contains more values than the header defines")
-            reporter = _text(row, "reporter", row_number)
-            if reporter == "0":
-                raise ValueError(
-                    f"Row {row_number}: reporter 0 is the UN Comtrade World aggregate; "
-                    "use individual reporting economies"
-                )
-            partner = _text(row, "partner", row_number)
-            if partner == "0":
-                raise ValueError(
-                    f"Row {row_number}: partner 0 is the UN Comtrade World aggregate; "
-                    "exclude it from the bilateral panel"
-                )
+            reporter = validate_m49_code(
+                _text(row, "reporter", row_number),
+                field="reporter",
+                row_number=row_number,
+            )
+            partner = validate_m49_code(
+                _text(row, "partner", row_number),
+                field="partner",
+                row_number=row_number,
+            )
             period = _text(row, "period", row_number)
             hs_code_raw = _text(row, "hs_code", row_number)
             hs_code = hs_code_raw.replace(".", "")
