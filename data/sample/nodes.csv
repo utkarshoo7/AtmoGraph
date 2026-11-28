@@ -1,0 +1,368 @@
+id,name,type,country,city,region,industry,lat,lon,base_risk
+S-SZ-ELEC-1,Shenzhen Electronics Supplier 1,supplier,China,Shenzhen,Asia,electronics,22.54,114.06,0.22
+M-SZ-ELEC-1,Shenzhen Electronics Manufacturer 1,manufacturer,China,Shenzhen,Asia,electronics,22.54,114.06,0.18
+P-SHANGHAI,Port of Shanghai,port,China,Shanghai,Asia,logistics,31.23,121.47,0.28
+P-ROTTERDAM,Port of Rotterdam,port,Netherlands,Rotterdam,Europe,logistics,51.95,4.48,0.3
+P-SINGAPORE,Port of Singapore,port,Singapore,Singapore,Asia,logistics,1.29,103.85,0.26
+P-LOSANGELES,Port of Los Angeles,port,USA,Los Angeles,North America,logistics,33.74,-118.27,0.24
+W-RTM-ELEC-1,Rotterdam Electronics Warehouse 1,warehouse,Netherlands,Rotterdam,Europe,electronics,51.95,4.48,0.16
+R-RTM-ELEC-1,Rotterdam Electronics Retailer 1,retailer,Netherlands,Rotterdam,Europe,electronics,51.95,4.48,0.12
+W-LA-ELEC-1,Los Angeles Electronics Warehouse 1,warehouse,USA,Los Angeles,North America,electronics,33.74,-118.27,0.15
+R-LA-ELEC-1,Los Angeles Electronics Retailer 1,retailer,USA,Los Angeles,North America,electronics,33.74,-118.27,0.11
+M-DET-AUTO-1,Detroit Automotive Manufacturer 1,manufacturer,USA,Detroit,North America,automotive,42.33,-83.05,0.2
+P-HAMBURG,Port of Hamburg,port,Germany,Hamburg,Europe,logistics,53.55,9.99,0.297
+P-FELIXSTOWE,Port of Felixstowe,port,UK,Felixstowe,Europe,logistics,51.96,1.35,0.233
+P-TOKYO,Port of Tokyo,port,Japan,Tokyo,Asia,logistics,35.68,139.69,0.313
+P-BUSAN,Port of Busan,port,South Korea,Busan,Asia,logistics,35.1,129.04,0.282
+P-TAIPEI,Port of Taipei,port,Taiwan,Taipei,Asia,logistics,25.03,121.57,0.168
+P-MUMBAI,Port of Mumbai,port,India,Mumbai,Asia,logistics,19.08,72.88,0.335
+P-CHENNAI,Port of Chennai,port,India,Chennai,Asia,logistics,13.08,80.27,0.295
+P-HOCHIMINHCITY,Port of Ho Chi Minh City,port,Vietnam,Ho Chi Minh City,Asia,logistics,10.82,106.63,0.299
+P-JEBELALI,Port of Jebel Ali,port,UAE,Jebel Ali,Middle East,logistics,24.99,55.06,0.174
+P-HOUSTON,Port of Houston,port,USA,Houston,North America,logistics,29.76,-95.37,0.236
+P-BOSTON,Port of Boston,port,USA,Boston,North America,logistics,42.36,-71.06,0.22
+P-SANTOS,Port of Santos,port,Brazil,Santos,South America,logistics,-23.96,-46.33,0.326
+P-MELBOURNE,Port of Melbourne,port,Australia,Melbourne,Oceania,logistics,-37.81,144.96,0.272
+S-ROTTER-ELEC-001,Rotterdam Electronics Supplier 1,supplier,Netherlands,Rotterdam,Europe,electronics,51.8878,4.18,0.297
+S-HAMBUR-AUTO-001,Hamburg Automotive Supplier 1,supplier,Germany,Hamburg,Europe,automotive,53.0702,10.3504,0.216
+S-STUTTG-PHAR-001,Stuttgart Pharma Supplier 1,supplier,Germany,Stuttgart,Europe,pharma,49.0639,9.02,0.239
+S-FELIXS-TEXT-001,Felixstowe Textiles Supplier 1,supplier,UK,Felixstowe,Europe,textiles,52.3924,1.6562,0.341
+S-LONDON-ENER-001,London Energy Supplier 1,supplier,UK,London,Europe,energy,51.4734,-0.6318,0.108
+S-SINGAP-FOOD-001,Singapore Food Supplier 1,supplier,Singapore,Singapore,Asia,food,1.4914,104.1192,0.096
+S-SHANGH-ELEC-001,Shanghai Electronics Supplier 1,supplier,China,Shanghai,Asia,electronics,31.0384,121.3275,0.34
+S-SHENZH-AUTO-001,Shenzhen Automotive Supplier 1,supplier,China,Shenzhen,Asia,automotive,22.1984,113.6529,0.191
+S-TOKYO-PHAR-001,Tokyo Pharma Supplier 1,supplier,Japan,Tokyo,Asia,pharma,35.3796,139.8768,0.193
+S-BUSAN-TEXT-001,Busan Textiles Supplier 1,supplier,South Korea,Busan,Asia,textiles,35.4659,129.2603,0.181
+S-TAIPEI-ENER-001,Taipei Energy Supplier 1,supplier,Taiwan,Taipei,Asia,energy,25.3955,121.9052,0.144
+S-MUMBAI-FOOD-001,Mumbai Food Supplier 1,supplier,India,Mumbai,Asia,food,18.8472,73.0807,0.166
+S-CHENNA-ELEC-001,Chennai Electronics Supplier 1,supplier,India,Chennai,Asia,electronics,12.7499,79.7281,0.092
+S-HYDERA-AUTO-001,Hyderabad Automotive Supplier 1,supplier,India,Hyderabad,Asia,automotive,17.5713,78.7157,0.286
+S-HANOI-PHAR-001,Hanoi Pharma Supplier 1,supplier,Vietnam,Hanoi,Asia,pharma,20.9848,105.9256,0.284
+S-HOCHIM-TEXT-001,Ho Chi Minh City Textiles Supplier 1,supplier,Vietnam,Ho Chi Minh City,Asia,textiles,10.396,106.8152,0.092
+S-JEBELA-ENER-001,Jebel Ali Energy Supplier 1,supplier,UAE,Jebel Ali,Middle East,energy,25.0618,55.3515,0.191
+S-LOSANG-FOOD-001,Los Angeles Food Supplier 1,supplier,USA,Los Angeles,North America,food,33.7989,-118.2049,0.24
+S-HOUSTO-ELEC-001,Houston Electronics Supplier 1,supplier,USA,Houston,North America,electronics,29.2439,-95.4396,0.141
+S-DETROI-AUTO-001,Detroit Automotive Supplier 1,supplier,USA,Detroit,North America,automotive,42.2294,-82.6613,0.114
+S-BOSTON-PHAR-001,Boston Pharma Supplier 1,supplier,USA,Boston,North America,pharma,41.8741,-71.3005,0.12
+S-SANTOS-TEXT-001,Santos Textiles Supplier 1,supplier,Brazil,Santos,South America,textiles,-23.7819,-46.2673,0.138
+S-SAOPAU-ENER-001,Sao Paulo Energy Supplier 1,supplier,Brazil,Sao Paulo,South America,energy,-23.3693,-46.733,0.285
+S-MELBOU-FOOD-001,Melbourne Food Supplier 1,supplier,Australia,Melbourne,Oceania,food,-38.1763,144.435,0.294
+S-ROTTER-ELEC-002,Rotterdam Electronics Supplier 2,supplier,Netherlands,Rotterdam,Europe,electronics,52.1946,4.4381,0.077
+S-HAMBUR-AUTO-002,Hamburg Automotive Supplier 2,supplier,Germany,Hamburg,Europe,automotive,53.5511,9.6075,0.098
+S-STUTTG-PHAR-002,Stuttgart Pharma Supplier 2,supplier,Germany,Stuttgart,Europe,pharma,48.7208,9.0491,0.259
+S-FELIXS-TEXT-002,Felixstowe Textiles Supplier 2,supplier,UK,Felixstowe,Europe,textiles,52.1033,1.198,0.14
+S-LONDON-ENER-002,London Energy Supplier 2,supplier,UK,London,Europe,energy,51.0898,0.3781,0.076
+S-SINGAP-FOOD-002,Singapore Food Supplier 2,supplier,Singapore,Singapore,Asia,food,1.5097,103.5925,0.323
+S-SHANGH-ELEC-002,Shanghai Electronics Supplier 2,supplier,China,Shanghai,Asia,electronics,31.5366,121.7086,0.341
+S-SHENZH-AUTO-002,Shenzhen Automotive Supplier 2,supplier,China,Shenzhen,Asia,automotive,22.2895,113.616,0.185
+S-TOKYO-PHAR-002,Tokyo Pharma Supplier 2,supplier,Japan,Tokyo,Asia,pharma,35.6314,139.3626,0.321
+S-BUSAN-TEXT-002,Busan Textiles Supplier 2,supplier,South Korea,Busan,Asia,textiles,35.1871,128.6845,0.142
+S-TAIPEI-ENER-002,Taipei Energy Supplier 2,supplier,Taiwan,Taipei,Asia,energy,25.3144,121.8114,0.307
+S-MUMBAI-FOOD-002,Mumbai Food Supplier 2,supplier,India,Mumbai,Asia,food,19.22,72.9725,0.18
+S-CHENNA-ELEC-002,Chennai Electronics Supplier 2,supplier,India,Chennai,Asia,electronics,12.6229,80.1774,0.245
+S-HYDERA-AUTO-002,Hyderabad Automotive Supplier 2,supplier,India,Hyderabad,Asia,automotive,17.3834,78.3028,0.062
+S-HANOI-PHAR-002,Hanoi Pharma Supplier 2,supplier,Vietnam,Hanoi,Asia,pharma,20.5937,105.9464,0.093
+S-HOCHIM-TEXT-002,Ho Chi Minh City Textiles Supplier 2,supplier,Vietnam,Ho Chi Minh City,Asia,textiles,11.2876,106.7192,0.101
+S-JEBELA-ENER-002,Jebel Ali Energy Supplier 2,supplier,UAE,Jebel Ali,Middle East,energy,25.09,54.5351,0.154
+S-LOSANG-FOOD-002,Los Angeles Food Supplier 2,supplier,USA,Los Angeles,North America,food,33.7205,-117.959,0.338
+S-HOUSTO-ELEC-002,Houston Electronics Supplier 2,supplier,USA,Houston,North America,electronics,29.7453,-95.3802,0.075
+S-DETROI-AUTO-002,Detroit Automotive Supplier 2,supplier,USA,Detroit,North America,automotive,42.4089,-83.0792,0.331
+S-BOSTON-PHAR-002,Boston Pharma Supplier 2,supplier,USA,Boston,North America,pharma,42.1747,-71.0373,0.13
+S-SANTOS-TEXT-002,Santos Textiles Supplier 2,supplier,Brazil,Santos,South America,textiles,-24.4862,-45.9711,0.182
+S-SAOPAU-ENER-002,Sao Paulo Energy Supplier 2,supplier,Brazil,Sao Paulo,South America,energy,-23.9457,-46.5706,0.319
+S-MELBOU-FOOD-002,Melbourne Food Supplier 2,supplier,Australia,Melbourne,Oceania,food,-37.6205,144.7194,0.083
+S-ROTTER-ELEC-003,Rotterdam Electronics Supplier 3,supplier,Netherlands,Rotterdam,Europe,electronics,52.1997,4.7755,0.248
+S-HAMBUR-AUTO-003,Hamburg Automotive Supplier 3,supplier,Germany,Hamburg,Europe,automotive,54.0076,9.6932,0.082
+S-STUTTG-PHAR-003,Stuttgart Pharma Supplier 3,supplier,Germany,Stuttgart,Europe,pharma,48.8403,9.038,0.061
+S-FELIXS-TEXT-003,Felixstowe Textiles Supplier 3,supplier,UK,Felixstowe,Europe,textiles,52.2991,1.1489,0.299
+S-LONDON-ENER-003,London Energy Supplier 3,supplier,UK,London,Europe,energy,51.28,-0.1134,0.336
+S-SINGAP-FOOD-003,Singapore Food Supplier 3,supplier,Singapore,Singapore,Asia,food,1.7696,103.4811,0.127
+S-SHANGH-ELEC-003,Shanghai Electronics Supplier 3,supplier,China,Shanghai,Asia,electronics,31.1586,122.0116,0.063
+S-SHENZH-AUTO-003,Shenzhen Automotive Supplier 3,supplier,China,Shenzhen,Asia,automotive,22.8135,114.4899,0.318
+S-TOKYO-PHAR-003,Tokyo Pharma Supplier 3,supplier,Japan,Tokyo,Asia,pharma,35.7007,139.4875,0.318
+S-BUSAN-TEXT-003,Busan Textiles Supplier 3,supplier,South Korea,Busan,Asia,textiles,35.2778,128.901,0.282
+S-TAIPEI-ENER-003,Taipei Energy Supplier 3,supplier,Taiwan,Taipei,Asia,energy,25.3015,121.3087,0.078
+S-MUMBAI-FOOD-003,Mumbai Food Supplier 3,supplier,India,Mumbai,Asia,food,18.7951,72.465,0.331
+S-CHENNA-ELEC-003,Chennai Electronics Supplier 3,supplier,India,Chennai,Asia,electronics,12.6986,79.9172,0.299
+S-HYDERA-AUTO-003,Hyderabad Automotive Supplier 3,supplier,India,Hyderabad,Asia,automotive,17.802,78.1561,0.23
+S-HANOI-PHAR-003,Hanoi Pharma Supplier 3,supplier,Vietnam,Hanoi,Asia,pharma,21.3351,106.369,0.143
+S-HOCHIM-TEXT-003,Ho Chi Minh City Textiles Supplier 3,supplier,Vietnam,Ho Chi Minh City,Asia,textiles,10.4283,106.0953,0.2
+S-JEBELA-ENER-003,Jebel Ali Energy Supplier 3,supplier,UAE,Jebel Ali,Middle East,energy,24.585,55.2554,0.119
+S-LOSANG-FOOD-003,Los Angeles Food Supplier 3,supplier,USA,Los Angeles,North America,food,33.747,-118.0563,0.087
+S-HOUSTO-ELEC-003,Houston Electronics Supplier 3,supplier,USA,Houston,North America,electronics,29.4298,-95.0355,0.224
+S-DETROI-AUTO-003,Detroit Automotive Supplier 3,supplier,USA,Detroit,North America,automotive,42.5929,-83.4558,0.265
+S-BOSTON-PHAR-003,Boston Pharma Supplier 3,supplier,USA,Boston,North America,pharma,42.8303,-71.1727,0.087
+S-SANTOS-TEXT-003,Santos Textiles Supplier 3,supplier,Brazil,Santos,South America,textiles,-23.9726,-46.1508,0.14
+S-SAOPAU-ENER-003,Sao Paulo Energy Supplier 3,supplier,Brazil,Sao Paulo,South America,energy,-23.7849,-46.1627,0.337
+S-MELBOU-FOOD-003,Melbourne Food Supplier 3,supplier,Australia,Melbourne,Oceania,food,-37.7493,145.1074,0.057
+S-ROTTER-ELEC-004,Rotterdam Electronics Supplier 4,supplier,Netherlands,Rotterdam,Europe,electronics,51.5544,4.391,0.082
+S-HAMBUR-AUTO-004,Hamburg Automotive Supplier 4,supplier,Germany,Hamburg,Europe,automotive,53.6556,10.4663,0.34
+S-STUTTG-PHAR-004,Stuttgart Pharma Supplier 4,supplier,Germany,Stuttgart,Europe,pharma,48.7441,9.4932,0.291
+S-FELIXS-TEXT-004,Felixstowe Textiles Supplier 4,supplier,UK,Felixstowe,Europe,textiles,51.5301,1.7124,0.055
+S-LONDON-ENER-004,London Energy Supplier 4,supplier,UK,London,Europe,energy,51.2159,-0.0962,0.289
+S-SINGAP-FOOD-004,Singapore Food Supplier 4,supplier,Singapore,Singapore,Asia,food,1.6945,103.9634,0.232
+S-SHANGH-ELEC-004,Shanghai Electronics Supplier 4,supplier,China,Shanghai,Asia,electronics,31.0916,121.3885,0.174
+S-SHENZH-AUTO-004,Shenzhen Automotive Supplier 4,supplier,China,Shenzhen,Asia,automotive,22.9442,114.0093,0.246
+S-TOKYO-PHAR-004,Tokyo Pharma Supplier 4,supplier,Japan,Tokyo,Asia,pharma,35.3903,139.9606,0.124
+S-BUSAN-TEXT-004,Busan Textiles Supplier 4,supplier,South Korea,Busan,Asia,textiles,34.6658,128.5632,0.295
+S-TAIPEI-ENER-004,Taipei Energy Supplier 4,supplier,Taiwan,Taipei,Asia,energy,24.6408,121.9271,0.228
+S-MUMBAI-FOOD-004,Mumbai Food Supplier 4,supplier,India,Mumbai,Asia,food,18.6883,73.3431,0.143
+S-CHENNA-ELEC-004,Chennai Electronics Supplier 4,supplier,India,Chennai,Asia,electronics,12.8432,79.889,0.1
+S-HYDERA-AUTO-004,Hyderabad Automotive Supplier 4,supplier,India,Hyderabad,Asia,automotive,16.8633,78.0009,0.085
+S-HANOI-PHAR-004,Hanoi Pharma Supplier 4,supplier,Vietnam,Hanoi,Asia,pharma,20.5387,105.9503,0.102
+S-HOCHIM-TEXT-004,Ho Chi Minh City Textiles Supplier 4,supplier,Vietnam,Ho Chi Minh City,Asia,textiles,10.703,106.4298,0.254
+S-JEBELA-ENER-004,Jebel Ali Energy Supplier 4,supplier,UAE,Jebel Ali,Middle East,energy,25.4025,55.4462,0.201
+S-LOSANG-FOOD-004,Los Angeles Food Supplier 4,supplier,USA,Los Angeles,North America,food,33.3896,-118.5596,0.063
+S-HOUSTO-ELEC-004,Houston Electronics Supplier 4,supplier,USA,Houston,North America,electronics,29.8384,-95.4621,0.125
+S-DETROI-AUTO-004,Detroit Automotive Supplier 4,supplier,USA,Detroit,North America,automotive,42.191,-83.0239,0.065
+S-BOSTON-PHAR-004,Boston Pharma Supplier 4,supplier,USA,Boston,North America,pharma,42.7268,-71.5528,0.081
+S-SANTOS-TEXT-004,Santos Textiles Supplier 4,supplier,Brazil,Santos,South America,textiles,-24.401,-45.9521,0.327
+S-SAOPAU-ENER-004,Sao Paulo Energy Supplier 4,supplier,Brazil,Sao Paulo,South America,energy,-23.0225,-46.2978,0.321
+S-MELBOU-FOOD-004,Melbourne Food Supplier 4,supplier,Australia,Melbourne,Oceania,food,-37.6533,145.2669,0.284
+S-ROTTER-ELEC-005,Rotterdam Electronics Supplier 5,supplier,Netherlands,Rotterdam,Europe,electronics,51.9897,4.4956,0.09
+S-HAMBUR-AUTO-005,Hamburg Automotive Supplier 5,supplier,Germany,Hamburg,Europe,automotive,53.5091,9.8636,0.307
+S-STUTTG-PHAR-005,Stuttgart Pharma Supplier 5,supplier,Germany,Stuttgart,Europe,pharma,48.5231,8.7837,0.242
+S-FELIXS-TEXT-005,Felixstowe Textiles Supplier 5,supplier,UK,Felixstowe,Europe,textiles,51.8686,1.0558,0.193
+S-LONDON-ENER-005,London Energy Supplier 5,supplier,UK,London,Europe,energy,51.363,-0.3198,0.16
+S-SINGAP-FOOD-005,Singapore Food Supplier 5,supplier,Singapore,Singapore,Asia,food,1.4943,103.6266,0.164
+S-SHANGH-ELEC-005,Shanghai Electronics Supplier 5,supplier,China,Shanghai,Asia,electronics,31.688,121.449,0.335
+S-SHENZH-AUTO-005,Shenzhen Automotive Supplier 5,supplier,China,Shenzhen,Asia,automotive,22.579,114.4434,0.149
+S-TOKYO-PHAR-005,Tokyo Pharma Supplier 5,supplier,Japan,Tokyo,Asia,pharma,36.0148,139.726,0.246
+S-BUSAN-TEXT-005,Busan Textiles Supplier 5,supplier,South Korea,Busan,Asia,textiles,34.867,129.2984,0.24
+S-TAIPEI-ENER-005,Taipei Energy Supplier 5,supplier,Taiwan,Taipei,Asia,energy,25.2443,121.9668,0.111
+S-MUMBAI-FOOD-005,Mumbai Food Supplier 5,supplier,India,Mumbai,Asia,food,19.2058,72.4346,0.09
+S-CHENNA-ELEC-005,Chennai Electronics Supplier 5,supplier,India,Chennai,Asia,electronics,12.6229,80.7495,0.268
+M-ROTTER-ELEC-001,Rotterdam Electronics Manufacturer 1,manufacturer,Netherlands,Rotterdam,Europe,electronics,52.4548,4.811,0.091
+M-HAMBUR-AUTO-001,Hamburg Automotive Manufacturer 1,manufacturer,Germany,Hamburg,Europe,automotive,53.8609,10.3146,0.228
+M-STUTTG-PHAR-001,Stuttgart Pharma Manufacturer 1,manufacturer,Germany,Stuttgart,Europe,pharma,48.5087,9.2791,0.334
+M-FELIXS-TEXT-001,Felixstowe Textiles Manufacturer 1,manufacturer,UK,Felixstowe,Europe,textiles,52.0878,0.9884,0.079
+M-LONDON-ENER-001,London Energy Manufacturer 1,manufacturer,UK,London,Europe,energy,51.5897,-0.1674,0.219
+M-SINGAP-FOOD-001,Singapore Food Manufacturer 1,manufacturer,Singapore,Singapore,Asia,food,1.5803,104.1792,0.207
+M-SHANGH-ELEC-001,Shanghai Electronics Manufacturer 1,manufacturer,China,Shanghai,Asia,electronics,31.3396,121.9444,0.198
+M-SHENZH-AUTO-001,Shenzhen Automotive Manufacturer 1,manufacturer,China,Shenzhen,Asia,automotive,22.1188,113.6065,0.086
+M-TOKYO-PHAR-001,Tokyo Pharma Manufacturer 1,manufacturer,Japan,Tokyo,Asia,pharma,35.5905,139.9918,0.247
+M-BUSAN-TEXT-001,Busan Textiles Manufacturer 1,manufacturer,South Korea,Busan,Asia,textiles,34.917,129.4782,0.251
+M-TAIPEI-ENER-001,Taipei Energy Manufacturer 1,manufacturer,Taiwan,Taipei,Asia,energy,24.7776,121.4206,0.279
+M-MUMBAI-FOOD-001,Mumbai Food Manufacturer 1,manufacturer,India,Mumbai,Asia,food,18.7034,72.4926,0.144
+M-CHENNA-ELEC-001,Chennai Electronics Manufacturer 1,manufacturer,India,Chennai,Asia,electronics,13.0117,80.1417,0.331
+M-HYDERA-AUTO-001,Hyderabad Automotive Manufacturer 1,manufacturer,India,Hyderabad,Asia,automotive,17.4483,78.9698,0.269
+M-HANOI-PHAR-001,Hanoi Pharma Manufacturer 1,manufacturer,Vietnam,Hanoi,Asia,pharma,21.0073,105.714,0.284
+M-HOCHIM-TEXT-001,Ho Chi Minh City Textiles Manufacturer 1,manufacturer,Vietnam,Ho Chi Minh City,Asia,textiles,11.0595,107.1263,0.346
+M-JEBELA-ENER-001,Jebel Ali Energy Manufacturer 1,manufacturer,UAE,Jebel Ali,Middle East,energy,25.3756,55.2108,0.086
+M-LOSANG-FOOD-001,Los Angeles Food Manufacturer 1,manufacturer,USA,Los Angeles,North America,food,33.8371,-118.0653,0.087
+M-HOUSTO-ELEC-001,Houston Electronics Manufacturer 1,manufacturer,USA,Houston,North America,electronics,29.7097,-95.0121,0.054
+M-DETROI-AUTO-002,Detroit Automotive Manufacturer 2,manufacturer,USA,Detroit,North America,automotive,42.2844,-83.1135,0.139
+M-BOSTON-PHAR-001,Boston Pharma Manufacturer 1,manufacturer,USA,Boston,North America,pharma,42.8203,-70.7506,0.141
+M-SANTOS-TEXT-001,Santos Textiles Manufacturer 1,manufacturer,Brazil,Santos,South America,textiles,-23.4133,-45.9129,0.083
+M-SAOPAU-ENER-001,Sao Paulo Energy Manufacturer 1,manufacturer,Brazil,Sao Paulo,South America,energy,-23.1794,-47.0629,0.135
+M-MELBOU-FOOD-001,Melbourne Food Manufacturer 1,manufacturer,Australia,Melbourne,Oceania,food,-37.6277,145.1251,0.35
+M-ROTTER-ELEC-002,Rotterdam Electronics Manufacturer 2,manufacturer,Netherlands,Rotterdam,Europe,electronics,52.3867,3.9619,0.077
+M-HAMBUR-AUTO-002,Hamburg Automotive Manufacturer 2,manufacturer,Germany,Hamburg,Europe,automotive,53.1573,10.2944,0.122
+M-STUTTG-PHAR-002,Stuttgart Pharma Manufacturer 2,manufacturer,Germany,Stuttgart,Europe,pharma,49.2317,9.3519,0.109
+M-FELIXS-TEXT-002,Felixstowe Textiles Manufacturer 2,manufacturer,UK,Felixstowe,Europe,textiles,51.416,0.8568,0.061
+M-LONDON-ENER-002,London Energy Manufacturer 2,manufacturer,UK,London,Europe,energy,51.8416,-0.4176,0.232
+M-SINGAP-FOOD-002,Singapore Food Manufacturer 2,manufacturer,Singapore,Singapore,Asia,food,0.803,104.1811,0.305
+M-SHANGH-ELEC-002,Shanghai Electronics Manufacturer 2,manufacturer,China,Shanghai,Asia,electronics,31.5293,121.6879,0.328
+M-SHENZH-AUTO-002,Shenzhen Automotive Manufacturer 2,manufacturer,China,Shenzhen,Asia,automotive,22.0342,113.732,0.301
+M-TOKYO-PHAR-002,Tokyo Pharma Manufacturer 2,manufacturer,Japan,Tokyo,Asia,pharma,35.685,139.9597,0.087
+M-BUSAN-TEXT-002,Busan Textiles Manufacturer 2,manufacturer,South Korea,Busan,Asia,textiles,35.4862,128.6607,0.239
+M-TAIPEI-ENER-002,Taipei Energy Manufacturer 2,manufacturer,Taiwan,Taipei,Asia,energy,24.6923,121.3178,0.27
+M-MUMBAI-FOOD-002,Mumbai Food Manufacturer 2,manufacturer,India,Mumbai,Asia,food,19.6082,73.0027,0.263
+M-CHENNA-ELEC-002,Chennai Electronics Manufacturer 2,manufacturer,India,Chennai,Asia,electronics,13.2079,79.7666,0.066
+M-HYDERA-AUTO-002,Hyderabad Automotive Manufacturer 2,manufacturer,India,Hyderabad,Asia,automotive,17.6205,78.1304,0.315
+M-HANOI-PHAR-002,Hanoi Pharma Manufacturer 2,manufacturer,Vietnam,Hanoi,Asia,pharma,20.6819,106.378,0.078
+M-HOCHIM-TEXT-002,Ho Chi Minh City Textiles Manufacturer 2,manufacturer,Vietnam,Ho Chi Minh City,Asia,textiles,11.1325,106.78,0.188
+M-JEBELA-ENER-002,Jebel Ali Energy Manufacturer 2,manufacturer,UAE,Jebel Ali,Middle East,energy,24.5996,55.5506,0.222
+M-LOSANG-FOOD-002,Los Angeles Food Manufacturer 2,manufacturer,USA,Los Angeles,North America,food,33.8258,-118.0502,0.14
+M-HOUSTO-ELEC-002,Houston Electronics Manufacturer 2,manufacturer,USA,Houston,North America,electronics,30.2447,-95.7567,0.245
+M-DETROI-AUTO-003,Detroit Automotive Manufacturer 3,manufacturer,USA,Detroit,North America,automotive,42.2244,-83.0784,0.203
+M-BOSTON-PHAR-002,Boston Pharma Manufacturer 2,manufacturer,USA,Boston,North America,pharma,41.9575,-71.3041,0.086
+M-SANTOS-TEXT-002,Santos Textiles Manufacturer 2,manufacturer,Brazil,Santos,South America,textiles,-24.0393,-46.2079,0.141
+M-SAOPAU-ENER-002,Sao Paulo Energy Manufacturer 2,manufacturer,Brazil,Sao Paulo,South America,energy,-23.647,-46.7303,0.24
+M-MELBOU-FOOD-002,Melbourne Food Manufacturer 2,manufacturer,Australia,Melbourne,Oceania,food,-37.7129,144.7587,0.115
+M-ROTTER-ELEC-003,Rotterdam Electronics Manufacturer 3,manufacturer,Netherlands,Rotterdam,Europe,electronics,51.8602,4.4515,0.061
+M-HAMBUR-AUTO-003,Hamburg Automotive Manufacturer 3,manufacturer,Germany,Hamburg,Europe,automotive,53.6297,10.0623,0.118
+M-STUTTG-PHAR-003,Stuttgart Pharma Manufacturer 3,manufacturer,Germany,Stuttgart,Europe,pharma,48.9427,9.3477,0.261
+M-FELIXS-TEXT-003,Felixstowe Textiles Manufacturer 3,manufacturer,UK,Felixstowe,Europe,textiles,52.2762,1.4041,0.145
+M-LONDON-ENER-003,London Energy Manufacturer 3,manufacturer,UK,London,Europe,energy,51.6486,-0.2833,0.179
+M-SINGAP-FOOD-003,Singapore Food Manufacturer 3,manufacturer,Singapore,Singapore,Asia,food,1.5504,104.275,0.204
+M-SHANGH-ELEC-003,Shanghai Electronics Manufacturer 3,manufacturer,China,Shanghai,Asia,electronics,31.234,121.4923,0.326
+M-SHENZH-AUTO-003,Shenzhen Automotive Manufacturer 3,manufacturer,China,Shenzhen,Asia,automotive,22.3359,114.4311,0.29
+M-TOKYO-PHAR-003,Tokyo Pharma Manufacturer 3,manufacturer,Japan,Tokyo,Asia,pharma,35.2574,139.2193,0.198
+M-BUSAN-TEXT-003,Busan Textiles Manufacturer 3,manufacturer,South Korea,Busan,Asia,textiles,34.6111,128.7987,0.303
+M-TAIPEI-ENER-003,Taipei Energy Manufacturer 3,manufacturer,Taiwan,Taipei,Asia,energy,24.6703,121.3653,0.15
+M-MUMBAI-FOOD-003,Mumbai Food Manufacturer 3,manufacturer,India,Mumbai,Asia,food,18.5462,73.2399,0.273
+M-CHENNA-ELEC-003,Chennai Electronics Manufacturer 3,manufacturer,India,Chennai,Asia,electronics,12.9395,79.889,0.307
+M-HYDERA-AUTO-003,Hyderabad Automotive Manufacturer 3,manufacturer,India,Hyderabad,Asia,automotive,16.9716,78.3414,0.23
+M-HANOI-PHAR-003,Hanoi Pharma Manufacturer 3,manufacturer,Vietnam,Hanoi,Asia,pharma,21.575,106.1493,0.338
+M-HOCHIM-TEXT-003,Ho Chi Minh City Textiles Manufacturer 3,manufacturer,Vietnam,Ho Chi Minh City,Asia,textiles,11.0264,106.8559,0.143
+M-JEBELA-ENER-003,Jebel Ali Energy Manufacturer 3,manufacturer,UAE,Jebel Ali,Middle East,energy,25.145,54.5218,0.166
+M-LOSANG-FOOD-003,Los Angeles Food Manufacturer 3,manufacturer,USA,Los Angeles,North America,food,33.7676,-118.6399,0.113
+M-HOUSTO-ELEC-003,Houston Electronics Manufacturer 3,manufacturer,USA,Houston,North America,electronics,30.1299,-94.832,0.1
+M-DETROI-AUTO-004,Detroit Automotive Manufacturer 4,manufacturer,USA,Detroit,North America,automotive,42.703,-82.5106,0.217
+M-BOSTON-PHAR-003,Boston Pharma Manufacturer 3,manufacturer,USA,Boston,North America,pharma,42.3031,-71.1782,0.092
+M-SANTOS-TEXT-003,Santos Textiles Manufacturer 3,manufacturer,Brazil,Santos,South America,textiles,-23.6791,-46.4028,0.074
+M-SAOPAU-ENER-003,Sao Paulo Energy Manufacturer 3,manufacturer,Brazil,Sao Paulo,South America,energy,-23.9343,-46.981,0.191
+M-MELBOU-FOOD-003,Melbourne Food Manufacturer 3,manufacturer,Australia,Melbourne,Oceania,food,-38.3109,144.6661,0.322
+M-ROTTER-ELEC-004,Rotterdam Electronics Manufacturer 4,manufacturer,Netherlands,Rotterdam,Europe,electronics,51.9392,4.5751,0.138
+M-HAMBUR-AUTO-004,Hamburg Automotive Manufacturer 4,manufacturer,Germany,Hamburg,Europe,automotive,53.0925,9.708,0.198
+M-STUTTG-PHAR-004,Stuttgart Pharma Manufacturer 4,manufacturer,Germany,Stuttgart,Europe,pharma,48.9313,9.3441,0.303
+M-FELIXS-TEXT-004,Felixstowe Textiles Manufacturer 4,manufacturer,UK,Felixstowe,Europe,textiles,52.2492,0.8639,0.251
+M-LONDON-ENER-004,London Energy Manufacturer 4,manufacturer,UK,London,Europe,energy,51.5535,-0.3077,0.16
+M-SINGAP-FOOD-004,Singapore Food Manufacturer 4,manufacturer,Singapore,Singapore,Asia,food,1.2708,104.1455,0.303
+W-ROTTER-ELEC-002,Rotterdam Electronics Warehouse 2,warehouse,Netherlands,Rotterdam,Europe,electronics,51.9553,4.9305,0.306
+W-HAMBUR-AUTO-001,Hamburg Automotive Warehouse 1,warehouse,Germany,Hamburg,Europe,automotive,53.9353,9.8146,0.226
+W-STUTTG-PHAR-001,Stuttgart Pharma Warehouse 1,warehouse,Germany,Stuttgart,Europe,pharma,48.8146,8.7455,0.2
+W-FELIXS-TEXT-001,Felixstowe Textiles Warehouse 1,warehouse,UK,Felixstowe,Europe,textiles,52.4191,1.4939,0.17
+W-LONDON-ENER-001,London Energy Warehouse 1,warehouse,UK,London,Europe,energy,51.3327,-0.4692,0.103
+W-SINGAP-FOOD-001,Singapore Food Warehouse 1,warehouse,Singapore,Singapore,Asia,food,1.7602,103.793,0.057
+W-SHANGH-ELEC-001,Shanghai Electronics Warehouse 1,warehouse,China,Shanghai,Asia,electronics,31.3383,120.928,0.142
+W-SHENZH-AUTO-001,Shenzhen Automotive Warehouse 1,warehouse,China,Shenzhen,Asia,automotive,22.7633,114.2071,0.133
+W-TOKYO-PHAR-001,Tokyo Pharma Warehouse 1,warehouse,Japan,Tokyo,Asia,pharma,35.8124,139.6653,0.345
+W-BUSAN-TEXT-001,Busan Textiles Warehouse 1,warehouse,South Korea,Busan,Asia,textiles,35.5437,129.2828,0.278
+W-TAIPEI-ENER-001,Taipei Energy Warehouse 1,warehouse,Taiwan,Taipei,Asia,energy,25.3402,121.9735,0.339
+W-MUMBAI-FOOD-001,Mumbai Food Warehouse 1,warehouse,India,Mumbai,Asia,food,19.3357,72.8141,0.084
+W-CHENNA-ELEC-001,Chennai Electronics Warehouse 1,warehouse,India,Chennai,Asia,electronics,13.2495,80.7868,0.216
+W-HYDERA-AUTO-001,Hyderabad Automotive Warehouse 1,warehouse,India,Hyderabad,Asia,automotive,17.1571,78.7471,0.345
+W-HANOI-PHAR-001,Hanoi Pharma Warehouse 1,warehouse,Vietnam,Hanoi,Asia,pharma,20.8611,105.4363,0.275
+W-HOCHIM-TEXT-001,Ho Chi Minh City Textiles Warehouse 1,warehouse,Vietnam,Ho Chi Minh City,Asia,textiles,11.1251,106.6187,0.062
+W-JEBELA-ENER-001,Jebel Ali Energy Warehouse 1,warehouse,UAE,Jebel Ali,Middle East,energy,24.9515,55.5857,0.346
+W-LOSANG-FOOD-001,Los Angeles Food Warehouse 1,warehouse,USA,Los Angeles,North America,food,34.0631,-118.7267,0.173
+W-HOUSTO-ELEC-001,Houston Electronics Warehouse 1,warehouse,USA,Houston,North America,electronics,30.0923,-94.9028,0.217
+W-DETROI-AUTO-001,Detroit Automotive Warehouse 1,warehouse,USA,Detroit,North America,automotive,41.8207,-83.19,0.297
+W-BOSTON-PHAR-001,Boston Pharma Warehouse 1,warehouse,USA,Boston,North America,pharma,41.9302,-70.8672,0.065
+W-SANTOS-TEXT-001,Santos Textiles Warehouse 1,warehouse,Brazil,Santos,South America,textiles,-23.6589,-45.928,0.264
+W-SAOPAU-ENER-001,Sao Paulo Energy Warehouse 1,warehouse,Brazil,Sao Paulo,South America,energy,-23.219,-47.1261,0.272
+W-MELBOU-FOOD-001,Melbourne Food Warehouse 1,warehouse,Australia,Melbourne,Oceania,food,-37.6759,145.3539,0.12
+W-ROTTER-ELEC-003,Rotterdam Electronics Warehouse 3,warehouse,Netherlands,Rotterdam,Europe,electronics,51.9661,4.675,0.051
+W-HAMBUR-AUTO-002,Hamburg Automotive Warehouse 2,warehouse,Germany,Hamburg,Europe,automotive,53.4415,10.4252,0.059
+W-STUTTG-PHAR-002,Stuttgart Pharma Warehouse 2,warehouse,Germany,Stuttgart,Europe,pharma,48.4914,9.5681,0.251
+W-FELIXS-TEXT-002,Felixstowe Textiles Warehouse 2,warehouse,UK,Felixstowe,Europe,textiles,52.3487,1.1288,0.154
+W-LONDON-ENER-002,London Energy Warehouse 2,warehouse,UK,London,Europe,energy,51.3966,-0.3777,0.227
+W-SINGAP-FOOD-002,Singapore Food Warehouse 2,warehouse,Singapore,Singapore,Asia,food,0.9464,103.3933,0.316
+W-SHANGH-ELEC-002,Shanghai Electronics Warehouse 2,warehouse,China,Shanghai,Asia,electronics,31.4694,121.8082,0.153
+W-SHENZH-AUTO-002,Shenzhen Automotive Warehouse 2,warehouse,China,Shenzhen,Asia,automotive,22.316,113.9587,0.35
+W-TOKYO-PHAR-002,Tokyo Pharma Warehouse 2,warehouse,Japan,Tokyo,Asia,pharma,35.7624,140.2373,0.091
+W-BUSAN-TEXT-002,Busan Textiles Warehouse 2,warehouse,South Korea,Busan,Asia,textiles,35.2047,128.9216,0.26
+W-TAIPEI-ENER-002,Taipei Energy Warehouse 2,warehouse,Taiwan,Taipei,Asia,energy,25.0266,121.1678,0.325
+W-MUMBAI-FOOD-002,Mumbai Food Warehouse 2,warehouse,India,Mumbai,Asia,food,18.6039,72.5522,0.16
+W-CHENNA-ELEC-002,Chennai Electronics Warehouse 2,warehouse,India,Chennai,Asia,electronics,13.0286,80.418,0.055
+W-HYDERA-AUTO-002,Hyderabad Automotive Warehouse 2,warehouse,India,Hyderabad,Asia,automotive,17.3024,78.9951,0.153
+W-HANOI-PHAR-002,Hanoi Pharma Warehouse 2,warehouse,Vietnam,Hanoi,Asia,pharma,21.0749,105.613,0.276
+W-HOCHIM-TEXT-002,Ho Chi Minh City Textiles Warehouse 2,warehouse,Vietnam,Ho Chi Minh City,Asia,textiles,10.5286,106.4379,0.319
+W-JEBELA-ENER-002,Jebel Ali Energy Warehouse 2,warehouse,UAE,Jebel Ali,Middle East,energy,25.0225,55.3265,0.323
+W-LOSANG-FOOD-002,Los Angeles Food Warehouse 2,warehouse,USA,Los Angeles,North America,food,33.9088,-118.4907,0.227
+W-HOUSTO-ELEC-002,Houston Electronics Warehouse 2,warehouse,USA,Houston,North America,electronics,29.5647,-95.749,0.122
+W-DETROI-AUTO-002,Detroit Automotive Warehouse 2,warehouse,USA,Detroit,North America,automotive,42.0916,-82.9824,0.312
+W-BOSTON-PHAR-002,Boston Pharma Warehouse 2,warehouse,USA,Boston,North America,pharma,42.6722,-71.1278,0.288
+W-SANTOS-TEXT-002,Santos Textiles Warehouse 2,warehouse,Brazil,Santos,South America,textiles,-23.4158,-46.1379,0.193
+W-SAOPAU-ENER-002,Sao Paulo Energy Warehouse 2,warehouse,Brazil,Sao Paulo,South America,energy,-23.1072,-46.3137,0.294
+W-MELBOU-FOOD-002,Melbourne Food Warehouse 2,warehouse,Australia,Melbourne,Oceania,food,-37.7416,144.5221,0.106
+W-ROTTER-ELEC-004,Rotterdam Electronics Warehouse 4,warehouse,Netherlands,Rotterdam,Europe,electronics,52.4509,4.494,0.246
+W-HAMBUR-AUTO-003,Hamburg Automotive Warehouse 3,warehouse,Germany,Hamburg,Europe,automotive,53.0394,10.4958,0.18
+W-STUTTG-PHAR-003,Stuttgart Pharma Warehouse 3,warehouse,Germany,Stuttgart,Europe,pharma,48.2752,8.9007,0.081
+W-FELIXS-TEXT-003,Felixstowe Textiles Warehouse 3,warehouse,UK,Felixstowe,Europe,textiles,51.9106,1.3677,0.07
+W-LONDON-ENER-003,London Energy Warehouse 3,warehouse,UK,London,Europe,energy,51.0161,-0.5572,0.144
+W-SINGAP-FOOD-003,Singapore Food Warehouse 3,warehouse,Singapore,Singapore,Asia,food,0.8066,104.068,0.165
+W-SHANGH-ELEC-003,Shanghai Electronics Warehouse 3,warehouse,China,Shanghai,Asia,electronics,31.0123,121.3535,0.112
+W-SHENZH-AUTO-003,Shenzhen Automotive Warehouse 3,warehouse,China,Shenzhen,Asia,automotive,21.9918,113.6333,0.175
+W-TOKYO-PHAR-003,Tokyo Pharma Warehouse 3,warehouse,Japan,Tokyo,Asia,pharma,35.1314,139.699,0.309
+W-BUSAN-TEXT-003,Busan Textiles Warehouse 3,warehouse,South Korea,Busan,Asia,textiles,34.9164,128.9645,0.197
+R-ROTTER-ELEC-002,Rotterdam Electronics Retailer 2,retailer,Netherlands,Rotterdam,Europe,electronics,52.3253,4.2164,0.284
+R-HAMBUR-AUTO-001,Hamburg Automotive Retailer 1,retailer,Germany,Hamburg,Europe,automotive,53.2667,9.9678,0.147
+R-STUTTG-PHAR-001,Stuttgart Pharma Retailer 1,retailer,Germany,Stuttgart,Europe,pharma,48.4811,8.9938,0.255
+R-FELIXS-TEXT-001,Felixstowe Textiles Retailer 1,retailer,UK,Felixstowe,Europe,textiles,51.4634,1.3068,0.329
+R-LONDON-ENER-001,London Energy Retailer 1,retailer,UK,London,Europe,energy,51.1255,-0.6279,0.263
+R-SINGAP-FOOD-001,Singapore Food Retailer 1,retailer,Singapore,Singapore,Asia,food,1.7507,103.3102,0.091
+R-SHANGH-ELEC-001,Shanghai Electronics Retailer 1,retailer,China,Shanghai,Asia,electronics,30.7144,121.0417,0.106
+R-SHENZH-AUTO-001,Shenzhen Automotive Retailer 1,retailer,China,Shenzhen,Asia,automotive,22.2558,114.1361,0.236
+R-TOKYO-PHAR-001,Tokyo Pharma Retailer 1,retailer,Japan,Tokyo,Asia,pharma,36.0644,139.1452,0.227
+R-BUSAN-TEXT-001,Busan Textiles Retailer 1,retailer,South Korea,Busan,Asia,textiles,35.231,128.669,0.306
+R-TAIPEI-ENER-001,Taipei Energy Retailer 1,retailer,Taiwan,Taipei,Asia,energy,25.421,121.2997,0.282
+R-MUMBAI-FOOD-001,Mumbai Food Retailer 1,retailer,India,Mumbai,Asia,food,19.0299,72.9938,0.326
+R-CHENNA-ELEC-001,Chennai Electronics Retailer 1,retailer,India,Chennai,Asia,electronics,12.9277,80.6145,0.345
+R-HYDERA-AUTO-001,Hyderabad Automotive Retailer 1,retailer,India,Hyderabad,Asia,automotive,17.7191,78.6008,0.146
+R-HANOI-PHAR-001,Hanoi Pharma Retailer 1,retailer,Vietnam,Hanoi,Asia,pharma,20.9354,105.6494,0.115
+R-HOCHIM-TEXT-001,Ho Chi Minh City Textiles Retailer 1,retailer,Vietnam,Ho Chi Minh City,Asia,textiles,10.3028,106.4611,0.073
+R-JEBELA-ENER-001,Jebel Ali Energy Retailer 1,retailer,UAE,Jebel Ali,Middle East,energy,24.622,55.3077,0.056
+R-LOSANG-FOOD-001,Los Angeles Food Retailer 1,retailer,USA,Los Angeles,North America,food,34.0024,-118.4711,0.262
+R-HOUSTO-ELEC-001,Houston Electronics Retailer 1,retailer,USA,Houston,North America,electronics,29.8632,-95.7814,0.317
+R-DETROI-AUTO-001,Detroit Automotive Retailer 1,retailer,USA,Detroit,North America,automotive,42.5424,-83.4098,0.093
+R-BOSTON-PHAR-001,Boston Pharma Retailer 1,retailer,USA,Boston,North America,pharma,42.901,-71.6056,0.202
+R-SANTOS-TEXT-001,Santos Textiles Retailer 1,retailer,Brazil,Santos,South America,textiles,-23.4176,-46.2369,0.055
+R-SAOPAU-ENER-001,Sao Paulo Energy Retailer 1,retailer,Brazil,Sao Paulo,South America,energy,-23.113,-46.2116,0.088
+R-MELBOU-FOOD-001,Melbourne Food Retailer 1,retailer,Australia,Melbourne,Oceania,food,-37.676,144.7105,0.211
+R-ROTTER-ELEC-003,Rotterdam Electronics Retailer 3,retailer,Netherlands,Rotterdam,Europe,electronics,52.054,4.2542,0.065
+R-HAMBUR-AUTO-002,Hamburg Automotive Retailer 2,retailer,Germany,Hamburg,Europe,automotive,53.9199,9.46,0.249
+R-STUTTG-PHAR-002,Stuttgart Pharma Retailer 2,retailer,Germany,Stuttgart,Europe,pharma,48.4844,9.5913,0.229
+R-FELIXS-TEXT-002,Felixstowe Textiles Retailer 2,retailer,UK,Felixstowe,Europe,textiles,52.0818,1.4089,0.126
+R-LONDON-ENER-002,London Energy Retailer 2,retailer,UK,London,Europe,energy,51.7054,0.1183,0.169
+R-SINGAP-FOOD-002,Singapore Food Retailer 2,retailer,Singapore,Singapore,Asia,food,1.5743,104.3818,0.22
+R-SHANGH-ELEC-002,Shanghai Electronics Retailer 2,retailer,China,Shanghai,Asia,electronics,31.246,120.9337,0.176
+R-SHENZH-AUTO-002,Shenzhen Automotive Retailer 2,retailer,China,Shenzhen,Asia,automotive,22.5623,113.9588,0.289
+R-TOKYO-PHAR-002,Tokyo Pharma Retailer 2,retailer,Japan,Tokyo,Asia,pharma,36.1086,139.5745,0.078
+R-BUSAN-TEXT-002,Busan Textiles Retailer 2,retailer,South Korea,Busan,Asia,textiles,34.7143,129.5477,0.255
+R-TAIPEI-ENER-002,Taipei Energy Retailer 2,retailer,Taiwan,Taipei,Asia,energy,24.6995,121.9649,0.104
+R-MUMBAI-FOOD-002,Mumbai Food Retailer 2,retailer,India,Mumbai,Asia,food,18.7634,72.8468,0.324
+R-CHENNA-ELEC-002,Chennai Electronics Retailer 2,retailer,India,Chennai,Asia,electronics,13.4962,80.137,0.27
+R-HYDERA-AUTO-002,Hyderabad Automotive Retailer 2,retailer,India,Hyderabad,Asia,automotive,17.6559,78.7442,0.205
+R-HANOI-PHAR-002,Hanoi Pharma Retailer 2,retailer,Vietnam,Hanoi,Asia,pharma,21.1069,105.4151,0.285
+R-HOCHIM-TEXT-002,Ho Chi Minh City Textiles Retailer 2,retailer,Vietnam,Ho Chi Minh City,Asia,textiles,11.2221,106.9579,0.321
+R-JEBELA-ENER-002,Jebel Ali Energy Retailer 2,retailer,UAE,Jebel Ali,Middle East,energy,24.6648,55.328,0.08
+R-LOSANG-FOOD-002,Los Angeles Food Retailer 2,retailer,USA,Los Angeles,North America,food,34.2671,-118.4051,0.057
+R-HOUSTO-ELEC-002,Houston Electronics Retailer 2,retailer,USA,Houston,North America,electronics,30.1863,-95.4859,0.266
+R-DETROI-AUTO-002,Detroit Automotive Retailer 2,retailer,USA,Detroit,North America,automotive,42.4496,-82.9609,0.146
+R-BOSTON-PHAR-002,Boston Pharma Retailer 2,retailer,USA,Boston,North America,pharma,42.472,-70.5811,0.173
+R-SANTOS-TEXT-002,Santos Textiles Retailer 2,retailer,Brazil,Santos,South America,textiles,-24.2936,-46.4651,0.19
+R-SAOPAU-ENER-002,Sao Paulo Energy Retailer 2,retailer,Brazil,Sao Paulo,South America,energy,-23.9558,-47.0008,0.168
+R-MELBOU-FOOD-002,Melbourne Food Retailer 2,retailer,Australia,Melbourne,Oceania,food,-37.9866,145.4604,0.255
+R-ROTTER-ELEC-004,Rotterdam Electronics Retailer 4,retailer,Netherlands,Rotterdam,Europe,electronics,51.5088,4.7589,0.123
+R-HAMBUR-AUTO-003,Hamburg Automotive Retailer 3,retailer,Germany,Hamburg,Europe,automotive,53.3059,9.6623,0.314
+R-STUTTG-PHAR-003,Stuttgart Pharma Retailer 3,retailer,Germany,Stuttgart,Europe,pharma,48.8042,9.1453,0.106
+R-FELIXS-TEXT-003,Felixstowe Textiles Retailer 3,retailer,UK,Felixstowe,Europe,textiles,51.4597,1.3296,0.128
+R-LONDON-ENER-003,London Energy Retailer 3,retailer,UK,London,Europe,energy,51.6778,-0.1349,0.338
+R-SINGAP-FOOD-003,Singapore Food Retailer 3,retailer,Singapore,Singapore,Asia,food,1.0177,103.6243,0.083
+R-SHANGH-ELEC-003,Shanghai Electronics Retailer 3,retailer,China,Shanghai,Asia,electronics,31.6444,121.9118,0.279
+R-SHENZH-AUTO-003,Shenzhen Automotive Retailer 3,retailer,China,Shenzhen,Asia,automotive,23.0706,114.5583,0.345
+R-TOKYO-PHAR-003,Tokyo Pharma Retailer 3,retailer,Japan,Tokyo,Asia,pharma,35.2816,139.4749,0.072
+R-BUSAN-TEXT-003,Busan Textiles Retailer 3,retailer,South Korea,Busan,Asia,textiles,34.6567,129.4204,0.216
+R-TAIPEI-ENER-003,Taipei Energy Retailer 3,retailer,Taiwan,Taipei,Asia,energy,25.0766,121.2018,0.235
+R-MUMBAI-FOOD-003,Mumbai Food Retailer 3,retailer,India,Mumbai,Asia,food,18.7063,73.2671,0.126
+R-CHENNA-ELEC-003,Chennai Electronics Retailer 3,retailer,India,Chennai,Asia,electronics,13.3386,80.0456,0.225
+R-HYDERA-AUTO-003,Hyderabad Automotive Retailer 3,retailer,India,Hyderabad,Asia,automotive,17.2853,78.776,0.161
+R-HANOI-PHAR-003,Hanoi Pharma Retailer 3,retailer,Vietnam,Hanoi,Asia,pharma,20.7075,106.3357,0.282
+R-HOCHIM-TEXT-003,Ho Chi Minh City Textiles Retailer 3,retailer,Vietnam,Ho Chi Minh City,Asia,textiles,11.2557,106.1904,0.086
+R-JEBELA-ENER-003,Jebel Ali Energy Retailer 3,retailer,UAE,Jebel Ali,Middle East,energy,25.3711,54.7074,0.129
+R-LOSANG-FOOD-003,Los Angeles Food Retailer 3,retailer,USA,Los Angeles,North America,food,33.6848,-118.5502,0.174
+R-HOUSTO-ELEC-003,Houston Electronics Retailer 3,retailer,USA,Houston,North America,electronics,30.1465,-94.958,0.263
+R-DETROI-AUTO-003,Detroit Automotive Retailer 3,retailer,USA,Detroit,North America,automotive,42.3639,-83.3268,0.152
+R-BOSTON-PHAR-003,Boston Pharma Retailer 3,retailer,USA,Boston,North America,pharma,41.9874,-70.576,0.123
+R-SANTOS-TEXT-003,Santos Textiles Retailer 3,retailer,Brazil,Santos,South America,textiles,-23.6549,-46.3106,0.316
+R-SAOPAU-ENER-003,Sao Paulo Energy Retailer 3,retailer,Brazil,Sao Paulo,South America,energy,-23.5173,-46.5898,0.197
+R-MELBOU-FOOD-003,Melbourne Food Retailer 3,retailer,Australia,Melbourne,Oceania,food,-38.2151,144.5482,0.18
+R-ROTTER-ELEC-005,Rotterdam Electronics Retailer 5,retailer,Netherlands,Rotterdam,Europe,electronics,51.9302,4.9785,0.336
+R-HAMBUR-AUTO-004,Hamburg Automotive Retailer 4,retailer,Germany,Hamburg,Europe,automotive,53.6099,9.6685,0.099
+R-STUTTG-PHAR-004,Stuttgart Pharma Retailer 4,retailer,Germany,Stuttgart,Europe,pharma,48.2631,8.7608,0.126
+R-FELIXS-TEXT-004,Felixstowe Textiles Retailer 4,retailer,UK,Felixstowe,Europe,textiles,51.7637,1.4689,0.325
+R-LONDON-ENER-004,London Energy Retailer 4,retailer,UK,London,Europe,energy,51.4005,-0.0949,0.19
+R-SINGAP-FOOD-004,Singapore Food Retailer 4,retailer,Singapore,Singapore,Asia,food,1.8275,104.2001,0.106
+R-SHANGH-ELEC-004,Shanghai Electronics Retailer 4,retailer,China,Shanghai,Asia,electronics,31.1956,121.0882,0.272
+R-SHENZH-AUTO-004,Shenzhen Automotive Retailer 4,retailer,China,Shenzhen,Asia,automotive,22.3655,113.5651,0.326
+R-TOKYO-PHAR-004,Tokyo Pharma Retailer 4,retailer,Japan,Tokyo,Asia,pharma,36.0039,139.825,0.153
+R-BUSAN-TEXT-004,Busan Textiles Retailer 4,retailer,South Korea,Busan,Asia,textiles,35.423,128.7232,0.275
+R-TAIPEI-ENER-004,Taipei Energy Retailer 4,retailer,Taiwan,Taipei,Asia,energy,24.9618,121.7229,0.327
+R-MUMBAI-FOOD-004,Mumbai Food Retailer 4,retailer,India,Mumbai,Asia,food,19.6227,72.639,0.051
+R-CHENNA-ELEC-004,Chennai Electronics Retailer 4,retailer,India,Chennai,Asia,electronics,13.0341,79.8619,0.069
+R-HYDERA-AUTO-004,Hyderabad Automotive Retailer 4,retailer,India,Hyderabad,Asia,automotive,17.5355,78.3722,0.096
+R-HANOI-PHAR-004,Hanoi Pharma Retailer 4,retailer,Vietnam,Hanoi,Asia,pharma,20.8311,106.0988,0.327
+R-HOCHIM-TEXT-004,Ho Chi Minh City Textiles Retailer 4,retailer,Vietnam,Ho Chi Minh City,Asia,textiles,10.9959,106.7397,0.188
+R-JEBELA-ENER-004,Jebel Ali Energy Retailer 4,retailer,UAE,Jebel Ali,Middle East,energy,25.4851,54.887,0.192
+R-LOSANG-FOOD-004,Los Angeles Food Retailer 4,retailer,USA,Los Angeles,North America,food,33.9359,-117.8894,0.103
+R-HOUSTO-ELEC-004,Houston Electronics Retailer 4,retailer,USA,Houston,North America,electronics,29.7046,-94.9383,0.062
+R-DETROI-AUTO-004,Detroit Automotive Retailer 4,retailer,USA,Detroit,North America,automotive,42.871,-83.0154,0.275
+R-BOSTON-PHAR-004,Boston Pharma Retailer 4,retailer,USA,Boston,North America,pharma,42.1427,-70.5677,0.248
+R-SANTOS-TEXT-004,Santos Textiles Retailer 4,retailer,Brazil,Santos,South America,textiles,-23.6976,-46.4365,0.16
+R-SAOPAU-ENER-004,Sao Paulo Energy Retailer 4,retailer,Brazil,Sao Paulo,South America,energy,-23.3082,-46.6202,0.219
+R-MELBOU-FOOD-004,Melbourne Food Retailer 4,retailer,Australia,Melbourne,Oceania,food,-37.8988,145.1218,0.322
+R-ROTTER-ELEC-006,Rotterdam Electronics Retailer 6,retailer,Netherlands,Rotterdam,Europe,electronics,51.849,4.4141,0.153
+R-HAMBUR-AUTO-005,Hamburg Automotive Retailer 5,retailer,Germany,Hamburg,Europe,automotive,53.1009,10.1742,0.088

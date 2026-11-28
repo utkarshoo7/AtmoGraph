@@ -1,0 +1,208 @@
+{
+  "synthetic": true,
+  "warning": "Ground truth is simulated diffusion, not observed logistics delay.",
+  "model": "NumPy GraphSAGE (5 layers, hidden 20), compared with an MLP and histogram gradient boosting that do not see edges.",
+  "features": [
+    "type_supplier",
+    "type_manufacturer",
+    "type_port",
+    "type_warehouse",
+    "type_retailer",
+    "industry_electronics",
+    "industry_automotive",
+    "industry_pharma",
+    "industry_textiles",
+    "industry_energy",
+    "industry_food",
+    "industry_logistics",
+    "in_degree",
+    "out_degree",
+    "mean_in_lead",
+    "base_risk",
+    "shock_severity",
+    "is_shocked"
+  ],
+  "split": {
+    "train_scenarios": 36,
+    "val_scenarios": 8,
+    "test_scenarios": 8
+  },
+  "nodes": 367,
+  "edges": 443,
+  "best_val_loss": 0.04834,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.80959,
+      "val_loss": 0.32449
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1856,
+      "val_loss": 0.17092
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.14053,
+      "val_loss": 0.17295
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.13772,
+      "val_loss": 0.12545
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.11309,
+      "val_loss": 0.12347
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.09843,
+      "val_loss": 0.09286
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.09372,
+      "val_loss": 0.11028
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.08295,
+      "val_loss": 0.08144
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.08096,
+      "val_loss": 0.07733
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.07265,
+      "val_loss": 0.05875
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.08011,
+      "val_loss": 0.05932
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.06915,
+      "val_loss": 0.05639
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.07425,
+      "val_loss": 0.08164
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.06997,
+      "val_loss": 0.04834
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.06393,
+      "val_loss": 0.05868
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.06358,
+      "val_loss": 0.05422
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.07053,
+      "val_loss": 0.06747
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.06616,
+      "val_loss": 0.05107
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.06438,
+      "val_loss": 0.05043
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.06756,
+      "val_loss": 0.05708
+    }
+  ],
+  "horizons": {
+    "30": {
+      "gnn": {
+        "mae": 0.1339,
+        "rmse": 0.1818,
+        "r2": 0.9889,
+        "mae_affected": 0.8723,
+        "affected_rows": 37
+      },
+      "mlp": {
+        "mae": 0.1203,
+        "rmse": 0.6835,
+        "r2": 0.8437,
+        "mae_affected": 4.2957,
+        "affected_rows": 37
+      },
+      "hist_gradient_boosting": {
+        "mae": 0.1121,
+        "rmse": 0.6953,
+        "r2": 0.8382,
+        "mae_affected": 4.6878,
+        "affected_rows": 37
+      }
+    },
+    "60": {
+      "gnn": {
+        "mae": 0.118,
+        "rmse": 0.1734,
+        "r2": 0.9904,
+        "mae_affected": 0.6397,
+        "affected_rows": 65
+      },
+      "mlp": {
+        "mae": 0.1678,
+        "rmse": 0.769,
+        "r2": 0.8107,
+        "mae_affected": 3.6077,
+        "affected_rows": 65
+      },
+      "hist_gradient_boosting": {
+        "mae": 0.1653,
+        "rmse": 0.7788,
+        "r2": 0.8058,
+        "mae_affected": 3.8298,
+        "affected_rows": 65
+      }
+    },
+    "90": {
+      "gnn": {
+        "mae": 0.1251,
+        "rmse": 0.1919,
+        "r2": 0.9882,
+        "mae_affected": 0.7188,
+        "affected_rows": 67
+      },
+      "mlp": {
+        "mae": 0.1788,
+        "rmse": 0.7699,
+        "r2": 0.8103,
+        "mae_affected": 3.489,
+        "affected_rows": 67
+      },
+      "hist_gradient_boosting": {
+        "mae": 0.1749,
+        "rmse": 0.78,
+        "r2": 0.8053,
+        "mae_affected": 3.7521,
+        "affected_rows": 67
+      }
+    }
+  },
+  "units": "days",
+  "mae_affected_means": "MAE only on node-rows whose simulated delay is at least 1 day."
+}

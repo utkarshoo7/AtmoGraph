@@ -1,0 +1,38 @@
+[
+  {
+    "id": "rotterdam-strike",
+    "title": "Strike halts the Port of Rotterdam",
+    "text": "Dock workers began a strike at the Port of Rotterdam today. Container terminals are shut and export schedules for electronics and automotive cargo are slipping. Logistics desks expect the disruption to last several weeks.",
+    "source": "sample"
+  },
+  {
+    "id": "singapore-typhoon",
+    "title": "Typhoon warning closes the Port of Singapore",
+    "text": "A typhoon is forcing the Port of Singapore to pause vessel traffic. Shipping lanes that use Singapore as a transshipment hub will miss connections.",
+    "source": "sample"
+  },
+  {
+    "id": "shenzhen-fire",
+    "title": "Fire at Shenzhen Electronics Supplier 1",
+    "text": "A fire stopped production at Shenzhen Electronics Supplier 1. Buyers in electronics manufacturing are looking for alternate components.",
+    "source": "sample"
+  },
+  {
+    "id": "shanghai-sanction",
+    "title": "Sanctions slow the Port of Shanghai",
+    "text": "A fresh sanction order is slowing customs release at the Port of Shanghai, with electronics shipments facing extra inspection.",
+    "source": "sample"
+  },
+  {
+    "id": "la-flood",
+    "title": "Flooding around the Port of Los Angeles",
+    "text": "Flood water has closed access roads to the Port of Los Angeles. Warehouses nearby are delaying outbound retail deliveries.",
+    "source": "sample"
+  },
+  {
+    "id": "detroit-shortage",
+    "title": "Parts shortage hits Detroit automotive plants",
+    "text": "A shortage of components is idling lines at Detroit Automotive Manufacturer 1. Downstream vehicle assembly dates are being pushed out.",
+    "source": "sample"
+  }
+]

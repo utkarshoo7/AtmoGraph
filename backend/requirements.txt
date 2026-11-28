@@ -1,0 +1,33 @@
+﻿# ===== AtmoGraph backend (LOCAL Windows) =====
+# GraphSAGE is implemented in NumPy (backend/atmograph/model.py).
+# PyTorch is not required to train or to run the API.
+
+# --- Web API ---
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-dotenv>=1.0
+pydantic>=2.6
+
+# --- Database ---
+neo4j>=5.20
+
+# --- Data / Simulation ---
+pandas>=2.1
+numpy>=1.26
+networkx>=3.2
+faker>=24.0
+
+# --- Training, EDA figures, presentation ---
+matplotlib>=3.8
+scikit-learn>=1.4
+python-pptx>=1.0
+
+# --- NLP (Stage 6) ---
+spacy>=3.7
+feedparser>=6.0
+requests>=2.31
+rapidfuzz>=3.6
+
+# --- Testing ---
+pytest>=8.0
+httpx>=0.27

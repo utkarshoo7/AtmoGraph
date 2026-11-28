@@ -1,0 +1,202 @@
+{
+  "synthetic": true,
+  "stats": {
+    "nodes": 367,
+    "edges": 443,
+    "weak_components": 31,
+    "avg_degree": 2.414,
+    "max_degree": 15,
+    "density": 0.0033
+  },
+  "by_type": {
+    "supplier": 110,
+    "retailer": 100,
+    "manufacturer": 80,
+    "warehouse": 60,
+    "port": 17
+  },
+  "by_region": {
+    "Asia": 167,
+    "Europe": 87,
+    "North America": 58,
+    "South America": 27,
+    "Middle East": 14,
+    "Oceania": 14
+  },
+  "by_industry": {
+    "electronics": 65,
+    "automotive": 59,
+    "pharma": 57,
+    "textiles": 57,
+    "energy": 56,
+    "food": 56,
+    "logistics": 17
+  },
+  "by_relation": {
+    "supplies": 217,
+    "sells": 116,
+    "exports": 61,
+    "delivers": 27,
+    "sea_lane": 22
+  },
+  "lead_time_mean_days": {
+    "delivers": 4.7,
+    "exports": 3.8,
+    "sea_lane": 18.41,
+    "sells": 2.46,
+    "supplies": 5.36
+  },
+  "degree": {
+    "min": 1,
+    "median": 2.0,
+    "max": 15
+  },
+  "rotterdam_strike": [
+    {
+      "id": "P-ROTTERDAM",
+      "name": "Port of Rotterdam",
+      "type": "port",
+      "city": "Rotterdam",
+      "delay_30": 22.4,
+      "delay_60": 22.4,
+      "delay_90": 22.4
+    },
+    {
+      "id": "W-RTM-ELEC-1",
+      "name": "Rotterdam Electronics Warehouse 1",
+      "type": "warehouse",
+      "city": "Rotterdam",
+      "delay_30": 14.1,
+      "delay_60": 14.1,
+      "delay_90": 14.1
+    },
+    {
+      "id": "R-RTM-ELEC-1",
+      "name": "Rotterdam Electronics Retailer 1",
+      "type": "retailer",
+      "city": "Rotterdam",
+      "delay_30": 0.0,
+      "delay_60": 9.09,
+      "delay_90": 9.09
+    },
+    {
+      "id": "P-LOSANGELES",
+      "name": "Port of Los Angeles",
+      "type": "port",
+      "city": "Los Angeles",
+      "delay_30": 6.33,
+      "delay_60": 6.33,
+      "delay_90": 6.33
+    },
+    {
+      "id": "W-LA-ELEC-1",
+      "name": "Los Angeles Electronics Warehouse 1",
+      "type": "warehouse",
+      "city": "Los Angeles",
+      "delay_30": 0.0,
+      "delay_60": 3.92,
+      "delay_90": 3.92
+    },
+    {
+      "id": "R-LA-ELEC-1",
+      "name": "Los Angeles Electronics Retailer 1",
+      "type": "retailer",
+      "city": "Los Angeles",
+      "delay_30": 0.0,
+      "delay_60": 2.49,
+      "delay_90": 2.49
+    },
+    {
+      "id": "R-TAIPEI-ENER-004",
+      "name": "Taipei Energy Retailer 4",
+      "type": "retailer",
+      "city": "Taipei",
+      "delay_30": 0.0,
+      "delay_60": 0.0,
+      "delay_90": 0.0
+    },
+    {
+      "id": "R-BUSAN-TEXT-004",
+      "name": "Busan Textiles Retailer 4",
+      "type": "retailer",
+      "city": "Busan",
+      "delay_30": 0.0,
+      "delay_60": 0.0,
+      "delay_90": 0.0
+    }
+  ],
+  "shenzhen_fire": [
+    {
+      "id": "S-SZ-ELEC-1",
+      "name": "Shenzhen Electronics Supplier 1",
+      "type": "supplier",
+      "city": "Shenzhen",
+      "delay_30": 25.2,
+      "delay_60": 25.2,
+      "delay_90": 25.2
+    },
+    {
+      "id": "M-SZ-ELEC-1",
+      "name": "Shenzhen Electronics Manufacturer 1",
+      "type": "manufacturer",
+      "city": "Shenzhen",
+      "delay_30": 14.9,
+      "delay_60": 14.9,
+      "delay_90": 14.9
+    },
+    {
+      "id": "P-SHANGHAI",
+      "name": "Port of Shanghai",
+      "type": "port",
+      "city": "Shanghai",
+      "delay_30": 0.0,
+      "delay_60": 8.89,
+      "delay_90": 8.89
+    },
+    {
+      "id": "P-LOSANGELES",
+      "name": "Port of Los Angeles",
+      "type": "port",
+      "city": "Los Angeles",
+      "delay_30": 0.0,
+      "delay_60": 2.26,
+      "delay_90": 2.78
+    },
+    {
+      "id": "P-ROTTERDAM",
+      "name": "Port of Rotterdam",
+      "type": "port",
+      "city": "Rotterdam",
+      "delay_30": 0.0,
+      "delay_60": 1.84,
+      "delay_90": 1.84
+    },
+    {
+      "id": "W-LA-ELEC-1",
+      "name": "Los Angeles Electronics Warehouse 1",
+      "type": "warehouse",
+      "city": "Los Angeles",
+      "delay_30": 0.0,
+      "delay_60": 0.0,
+      "delay_90": 1.72
+    },
+    {
+      "id": "W-RTM-ELEC-1",
+      "name": "Rotterdam Electronics Warehouse 1",
+      "type": "warehouse",
+      "city": "Rotterdam",
+      "delay_30": 0.0,
+      "delay_60": 0.0,
+      "delay_90": 1.16
+    },
+    {
+      "id": "R-LA-ELEC-1",
+      "name": "Los Angeles Electronics Retailer 1",
+      "type": "retailer",
+      "city": "Los Angeles",
+      "delay_30": 0.0,
+      "delay_60": 0.0,
+      "delay_90": 0.89
+    }
+  ]
+}
