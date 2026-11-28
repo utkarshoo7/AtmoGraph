@@ -151,6 +151,94 @@ class AuditComtradeCoverageTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "no data rows"):
             audit.audit_coverage(self.path, start_period="201701", end_period="201701")
 
+
+    def test_manifest_distinguishes_empty_completed_queries_from_missing_evidence(self):
+        write_csv(self.path, [sample_row(period="201701")])
+        manifest_path = self.directory / "manifest.json"
+        manifest_path.write_text(json.dumps({
+            "version": 1,
+            "classification_code": "H5",
+            "completed": {
+                "356:201701": {"row_count": 1},
+                "356:201702": {"row_count": 0},
+                "840:201701": {"row_count": 0},
+            },
+        }), encoding="utf-8")
+
+        report = audit.audit_coverage(
+            self.path,
+            start_period="201701",
+            end_period="201703",
+            manifest_path=manifest_path,
+        )
+        india = next(item for item in report["reporter_coverage"] if item["reporter"] == "356")
+        self.assertEqual(india["completed_query_months"], ["201701", "201702"])
+        self.assertEqual(india["completed_query_without_rows_months"], ["201702"])
+        self.assertEqual(india["no_completion_evidence_months"], ["201703"])
+        self.assertEqual(india["untracked_observed_months"], [])
+
+        india_854231 = next(
+            item for item in report["reporter_hs6_coverage"]
+            if item["reporter"] == "356" and item["hs_code"] == "854231"
+        )
+        self.assertEqual(india_854231["completed_query_without_hs6_rows_months"], ["201702"])
+        self.assertEqual(india_854231["no_completion_evidence_months"], ["201703"])
+
+        zero_row_reporter = next(
+            item for item in report["reporter_coverage"] if item["reporter"] == "840"
+        )
+        self.assertEqual(zero_row_reporter["completed_query_without_rows_months"], ["201701"])
+        self.assertEqual(report["query_tracking"]["completed_reporter_month_count"], 3)
+        self.assertEqual(report["query_tracking"]["completed_without_bilateral_rows_count"], 2)
+
+    def test_manifest_allows_header_only_csv_when_query_completed_without_bilateral_rows(self):
+        write_csv(self.path, [])
+        manifest_path = self.directory / "manifest.json"
+        manifest_path.write_text(json.dumps({
+            "version": 1,
+            "classification_code": "H5",
+            "completed": {"356:201701": {"row_count": 0}},
+        }), encoding="utf-8")
+
+        report = audit.audit_coverage(
+            self.path,
+            start_period="201701",
+            end_period="201701",
+            manifest_path=manifest_path,
+        )
+        self.assertEqual(report["summary"]["row_count"], 0)
+        self.assertEqual(report["reporter_coverage"][0]["reporter"], "356")
+        self.assertEqual(report["query_tracking"]["completed_without_bilateral_rows_count"], 1)
+
+    def test_manifest_row_counts_and_classification_must_match_panel(self):
+        write_csv(self.path, [sample_row()])
+        manifest_path = self.directory / "manifest.json"
+        manifest_path.write_text(json.dumps({
+            "version": 1,
+            "classification_code": "H5",
+            "completed": {"356:201701": {"row_count": 2}},
+        }), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "manifest row_count"):
+            audit.audit_coverage(
+                self.path,
+                start_period="201701",
+                end_period="201701",
+                manifest_path=manifest_path,
+            )
+
+        manifest_path.write_text(json.dumps({
+            "version": 1,
+            "classification_code": "H6",
+            "completed": {"356:201701": {"row_count": 1}},
+        }), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "does not match CSV classifications"):
+            audit.audit_coverage(
+                self.path,
+                start_period="201701",
+                end_period="201701",
+                manifest_path=manifest_path,
+            )
+
     def test_cli_writes_json_report(self):
         write_csv(self.path, [sample_row()])
         output = self.directory / "reports" / "coverage.json"

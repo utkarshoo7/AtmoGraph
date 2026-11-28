@@ -84,3 +84,19 @@ python scripts/validate_trade_data.py data/comtrade/ic_imports_monthly.csv --str
 The standard-library validator checks required columns, non-empty identifiers, period format and scope, HS6 scope, finite non-negative import values, optional quantity values, empty datasets, and duplicate observation keys. It reports row counts, period range, HS6 codes, missing quantity rows, and warnings as JSON. It does not download data, validate the upstream API query, prove that the selected classification revision is consistent, or infer missing months as zero.
 
 The downstream graph should use exporter/partner → importer/reporter direction for a \`REPORTED_IMPORT\` relationship, while retaining the reporter/partner semantics and period/HS6 provenance. This is a reported-partner exposure network, not a verified physical supply-chain map.
+
+
+## Coverage audit and query-completion evidence
+
+For a downloader-produced panel, pass the matching resume manifest to the coverage audit:
+
+```bash
+python scripts/audit_comtrade_coverage.py data/comtrade/ic_imports_monthly.csv \
+  --start-period 201701 --end-period 202512 \
+  --manifest data/comtrade/manifest.json \
+  --output data/comtrade/coverage_report.json
+```
+
+The manifest lets the audit distinguish a completed reporter-month request with zero normalized bilateral rows from a month with no completion evidence. It also checks that the manifest's row counts and HS classification match the normalized CSV. A completed empty response is not interpreted as zero trade.
+
+Without a manifest, the audit can only infer whether a month has rows in the CSV. In that mode, `missing_months` does not establish whether a request was never made or completed without bilateral rows. Use the matching manifest when assessing extraction completeness.

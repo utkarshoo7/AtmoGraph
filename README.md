@@ -65,7 +65,7 @@ This check validates the standardized CSV; it does **not** fetch Comtrade data. 
 After downloading and validating a panel, produce a coverage report for the candidate reporter set:
 
 ```bash
-python scripts/audit_comtrade_coverage.py data/comtrade/ic_imports_monthly.csv --start-period 201701 --end-period 202512 --output data/comtrade/coverage_report.json
+python scripts/audit_comtrade_coverage.py data/comtrade/ic_imports_monthly.csv --start-period 201701 --end-period 202512 --manifest data/comtrade/manifest.json --output data/comtrade/coverage_report.json
 ```
 
 The report shows reporter-month and reporter-by-HS6 coverage, exact missing months, partner counts, quantity completeness, monthly row counts, duplicate observation keys, and the classification revision. It rejects mixed H5/H6 panels and the UN Comtrade World aggregate (code `0`) so neither can silently inflate bilateral coverage. Narrow the start/end period for a shorter pilot. Use observed coverage to choose reporters; missing observations remain unknown, not zero. This is a coverage audit, not a data downloader or a claim that every absent month means zero trade.
