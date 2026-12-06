@@ -1,5 +1,5 @@
 ﻿# AtmoGraph: Supply Chain Ripple Effect Predictor
-
+Badia 
 Internship project for **Sarthak Agarwal** (sarthaktmu2006@gmail.com), Infotact Solutions, assignment **ITS/DSML/1335**.
 
 A disruption hits one facility. AtmoGraph estimates how many days of delay show up at the other facilities after 30, 60, and 90 days.
